@@ -12,9 +12,9 @@
 * arReport
  
 **Software**
-* Maya
+* [Maya](https://github.com/alexanderrichter/arPipeline/wiki/Maya-%5BarPipeline%5D)
 * Houdini
-* Nuke
+* [Nuke](https://github.com/alexanderrichter/arPipeline/wiki/Nuke-%5BarPipeline%5D)
 
 **Library**
 
