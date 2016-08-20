@@ -1,4 +1,3 @@
-## **Principles**
 * **reuse**
   * code - script & ui
 
