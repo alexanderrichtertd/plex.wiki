@@ -9,8 +9,37 @@
 ### arSave
 ![arSave](https://cloud.githubusercontent.com/assets/9514022/17834409/554de8d6-673f-11e6-96be-f7dba1bd02f6.png)
 
+* if (unsaved):
+ * Save As(s)
+ * create folder
+ * overwrite existing save
+ * save overview
+ * select task
+ * select type (shot | asset)
+
+* input check (pipeline conformity: 010_shotName or assetName)
+
+
 ### arSaveAs
 ![arSaveAs](https://cloud.githubusercontent.com/assets/9514022/17834410/5a128368-673f-11e6-96dd-f590f85ccc09.png)
+
+if (saved):
+* Save
+* save path
+* version incrementation (v001+)
+* user finding (arichter -> ar)
+* creates a PUBLISH & backup file
+* executes task based scripts
+* search for file
+* add comments
+
+* checks for pipeline conformity (small check)
+* report (bug | suggestion)
+* get help (wiki)
+* open save folder
+* switch to SaveAs to save current scene as new
+
+shortcuts (RETURN - accept | ESC - cancel)
 
 ### arLoad
 ![arLoad](https://cloud.githubusercontent.com/assets/9514022/17834408/4e16f42c-673f-11e6-9217-0f9f43c301ce.png)
