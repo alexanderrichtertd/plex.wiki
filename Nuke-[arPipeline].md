@@ -1,3 +1,60 @@
 ![Nuke Video](https://cloud.githubusercontent.com/assets/9514022/17834334/6e6bca94-673b-11e6-83bc-a35af0d7c45d.png)
 
 [Nuke Tutorial Video](https://vimeo.com/148166022)
+
+
+***
+### Toolbar
+![Nuke Toolbar](https://cloud.githubusercontent.com/assets/9514022/17834469/a7a9ebdc-6741-11e6-8399-51c701a048e8.png)
+
+* Save (Save | Save As)
+ * saves file
+ * increment version
+ * sets author initials
+ * check pipeline conformity
+
+* Load
+ * load existing comps
+ * get an overview
+
+* arWrite (see below)
+* Nodes (all gizmos in the nuke/gizmo folder)
+
+* Plugins
+ * rrSubmit (by Holger)
+ * submit with bpWrite (Write_EXR, Write_JPG)
+
+* Renderthreads (by Vincent)
+ * render with multiple threads
+
+* Report
+ * Report Error
+ * Make a Suggestion
+
+* Help
+ * open wiki at your webbrowser
+
+***
+
+### arWrite [ALT + W]
+![arWrite](https://cloud.githubusercontent.com/assets/9514022/17834468/a51c2c0e-6741-11e6-925b-47a92517fe04.PNG)
+
+* add status (previz, final ... in meta and file name)
+* creates a PUBLISH copy (for edit)
+
+* sets render path (EXR, JPG)
+* open render path folder
+* open render in RV player
+
+* sets resolution
+* letterbox (16:9, 21:9)
+* set frame range
+
+* add meta
+ * file, time, user, frame range, current frame, status, project, comment
+ * add comment
+
+* submit: renderthreads | rrender | local
+ * renderthreads: choose threads
+ * local (WARNING: Just EXR works currently. please uncheck JPG)
+* RENDER
