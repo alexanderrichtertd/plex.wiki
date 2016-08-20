@@ -1,6 +1,6 @@
 
 
-# What is arPipeline?
+## **What is arPipeline?**
 
 **Software Pipeline** - Defines which software is used at which point
 **Naming Convention** - Regulates the naming of WORK (for yourself) and PUBLISH (share with others) files
@@ -10,7 +10,7 @@
 **Tipps & Tricks**    - Sums up some hacks or typical problems
 
 
-# How to use arPipeline?
+## **How to use arPipeline?**
 ### Maya
 
 ### Nuke
@@ -18,23 +18,23 @@
 ### Houdini
 
 
-# How to initialize arPipeline?
+## **How to initialize arPipeline?**
 Current the pipeline is under some restrictions and can't be shared at the time.
 
 
-# Principles
- ☐ **reuse**
- code - script & ui
+## **Principles**
+* **reuse**
+  * code - script & ui
 
- ☐ **independent (if possible)**
- path | software | OS
+* **independent (if possible)**
+  * path | software | OS
 
- ☐ **easy to understand**
- readability before complexity
+* **easy to understand**
+  * readability before complexity
 
- ☐ **modular (but closed)**
- add | change | delete without breaking
- but not exclude with full functionality
+* **modular (but closed)** 
+  * add | change | delete without breaking
+  * but not exclude with full functionality
 
- ☐ **specific before general**
- project settings before pipeline settings
+* **specific before general**
+  * project settings before pipeline settings
