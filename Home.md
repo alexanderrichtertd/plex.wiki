@@ -3,8 +3,6 @@
 ## **What is arPipeline?**
 
 
-
-
 ## **How to use arPipeline?**
 ### Maya
 [Vimeo Maya](https://vimeo.com/173143116)
@@ -15,7 +13,7 @@
 ### Houdini
 
 
-## **How to initialize arPipeline?**
+## **Quick Start**
 Not possible at the moment.
 
 
