@@ -1,7 +1,7 @@
 **[Introduction](https://github.com/alexanderrichter/arPipeline/wiki)**
 
 **Pipeline Basics**
-* Principles
+* [Principles](https://github.com/alexanderrichter/arPipeline/wiki/Principles)
 * Structure
 * Software Pipeline
 * Naming Convention
