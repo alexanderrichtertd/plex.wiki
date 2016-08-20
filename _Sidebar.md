@@ -9,7 +9,7 @@
 
 **Utilities**
 * [arSave/-Load/-SaveAs](https://github.com/alexanderrichter/arPipeline/wiki/arSave)
-* arReport
+* [arReport](https://github.com/alexanderrichter/arPipeline/wiki/arReport)
  
 **Software**
 * [Maya](https://github.com/alexanderrichter/arPipeline/wiki/Maya-%5BarPipeline%5D)
