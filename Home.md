@@ -7,14 +7,16 @@
 
 ## **How to use arPipeline?**
 ### Maya
+[Vimeo Maya](https://vimeo.com/173143116)
 
 ### Nuke
+[Vimeo Nuke](https://vimeo.com/148166022)
 
 ### Houdini
 
 
 ## **How to initialize arPipeline?**
-Current the pipeline is under some restrictions and can't be shared at the time.
+Not possible at the moment.
 
 
 ## **Principles**
@@ -33,10 +35,3 @@ Current the pipeline is under some restrictions and can't be shared at the time.
 
 * **specific before general**
   * project settings before pipeline settings
-
-* **Software Pipeline** - Defines which software is used at which point
-* **Naming Convention** - Regulates the naming of WORK (for yourself) and PUBLISH (share with others) files
-* **Formats**           - Shows which format every department will expect (input) and delivers (output)
-* **Software**          - Lists the software used in this project and its available plugins
-* **Settings**          - Set up of settings you need to consider while working on the project
-* **Tipps & Tricks**    - Sums up some hacks or typical problems
