@@ -8,7 +8,7 @@
 * Format
 
 **Utilities**
-* [arSave/-Load/-SaveAs](https://github.com/alexanderrichter/arPipeline/wiki/arSave)
+* [arSave/-Load](https://github.com/alexanderrichter/arPipeline/wiki/arSave)
 * [arReport](https://github.com/alexanderrichter/arPipeline/wiki/arReport)
  
 **Software**
