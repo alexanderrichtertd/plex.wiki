@@ -11,6 +11,7 @@
 
 * input check (pipeline conformity: 010_shotName or assetName)
 
+***
 
 ### arSaveAs
 ![arSaveAs](https://cloud.githubusercontent.com/assets/9514022/17834410/5a128368-673f-11e6-96dd-f590f85ccc09.png)
@@ -33,6 +34,8 @@ if (saved):
 
 shortcuts (RETURN - accept | ESC - cancel)
 
+***
+
 ### arLoad
 ![arLoad](https://cloud.githubusercontent.com/assets/9514022/17834408/4e16f42c-673f-11e6-9217-0f9f43c301ce.png)
 
@@ -53,5 +56,22 @@ shortcuts (RETURN - accept | ESC - cancel)
 * show modification date & file size
 * show file preview (thumb)
 
+***
+
 ### arReport
 ![arReport](https://cloud.githubusercontent.com/assets/9514022/17834405/495836b2-673f-11e6-8884-9ae0b8180c48.png)
+* report bug | suggestion
+* select script | other with title
+* add comment
+* add error message
+
+* add error image
+ * capture screen (screenshot)
+ * select image
+
+* show current software & user
+* get help (wiki)
+
+* ADMIN
+ * show reports & count
+ * open reported file (software icon if enabled)
