@@ -43,3 +43,21 @@ shortcuts (RETURN - accept | ESC - cancel)
 
 ### arLoad
 ![arLoad](https://cloud.githubusercontent.com/assets/9514022/17834408/4e16f42c-673f-11e6-9217-0f9f43c301ce.png)
+
+* load
+ * shots (ANIM | FX | LIGHT | RENDER)
+ * assets (SCAN | MODEL | GROOM | TEX | SHD | RIG | MUSCLE)
+ * rnd
+ * open texture files
+  * .tif, .exr
+  * .ptx (in ptxview)
+
+* load references of a file [.mb | .ma | .abc | .obj | .fbx]
+
+* shot | assets overview
+* open shot folder
+
+* show PUBLISH files
+* show modification date & file size
+* show file preview (thumb)
+
