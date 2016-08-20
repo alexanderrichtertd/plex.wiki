@@ -22,10 +22,8 @@
 * selected objects
 * set start & end frame (standard: animation range)
 
-> Alembic Export
-* OUT
- * what is checked?
- * merge (checked): one abc will be exported (PUBLISH)
- * merge (unchecked): every check will be exported separately as abc
- * hidden (checkd) will export hidden files
- * hidden (uncheckd) will not export hidden files
+> Checked
+* merge (+): one abc will be exported (PUBLISH)
+* merge (-): every check will be exported separately as abc
+* hidden (+) will export hidden files
+* hidden (-) will not export hidden files
