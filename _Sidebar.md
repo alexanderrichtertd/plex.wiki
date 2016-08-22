@@ -1,4 +1,4 @@
-**[Home](https://github.com/alexanderrichter/arPipeline/wiki)**
+**[Introduction](https://github.com/alexanderrichter/arPipeline/wiki)**
 
 **Pipeline Basics**
 * [Principles](https://github.com/alexanderrichter/arPipeline/wiki/Principles)
