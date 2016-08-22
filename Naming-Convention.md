@@ -6,11 +6,17 @@
 * diff  - diffuse
 * diffR - diffuse roughtness
 
+* sssW - subsurface scattering weight
+
 * spec  - specular color (mostly metal)
 * specR - specular roughtness
 
 * bump  - bump map
 * norm  - normal map
+
+* trans - transparency
+* emis  - emission
+* mask  - mask
 
 **16 bit exr**
 * disp  - displacement
