@@ -8,14 +8,13 @@
 ![Nuke Toolbar](https://cloud.githubusercontent.com/assets/9514022/17834469/a7a9ebdc-6741-11e6-8399-51c701a048e8.png)
 
 * [arSave (Save | Save As)](https://github.com/alexanderrichter/arPipeline/wiki/arSave#arsave)
- * saves file
- * increment version
+ * saves file (increment version)
  * sets author initials
- * check pipeline conformity
+ * checks pipeline conformity
 
 * [arLoad](https://github.com/alexanderrichter/arPipeline/wiki/arSave#arload)
- * load existing comps
- * get an overview
+ * load existing comps/shots
+ * overview
 
 * [arWrite](https://github.com/alexanderrichter/arPipeline/wiki/Nuke-%5BarPipeline%5D#arwrite-alt--w)
 * Nodes (all gizmos in the nuke/gizmo folder)
@@ -24,13 +23,13 @@
  * rrSubmit ([Royal Render](http://www.royalrender.de/))
 
 * Renderthreads (by [Vincent Ullmann](http://www.vincentullmann.com/))
- * render with multiple threads
+ * multi thread render
 
 * [arReport](https://github.com/alexanderrichter/arPipeline/wiki/arReport)
  * Report Error | Suggestion
 
 * Help
- * open wiki at your webbrowser
+ * open wiki with your webbrowser
 
 ***
 
@@ -45,14 +44,15 @@
 * open render in RV player
 
 * sets resolution
-* letterbox (16:9, 21:9)
-* set frame range
+* letterbox (16:9, 21:9, custom)
+* set shot or custom frame range
 
-* add meta
- * file, time, user, frame range, current frame, status, project, comment
- * add comment
+* add meta text
+ * file name, current time, user, frame range, current frame, status, project, comment
 
 * submit: renderthreads | rrender | local
  * renderthreads: choose threads
- * local (WARNING: Just EXR works currently. please uncheck JPG)
+ * rrSubmit
+ * local
+
 * RENDER
