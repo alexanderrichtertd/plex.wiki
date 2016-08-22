@@ -3,9 +3,8 @@
 **Pipeline Basics**
 * [Principles](https://github.com/alexanderrichter/arPipeline/wiki/Principles)
 * Structure
-* Software Pipeline
-* Naming Convention
-* Format
+* [Software Pipeline](https://github.com/alexanderrichter/arPipeline/wiki/Software-Pipeline)
+* [Naming Convention](https://github.com/alexanderrichter/arPipeline/wiki/Naming-Convention)
 
 **Utilities**
 * [arSave/-Load](https://github.com/alexanderrichter/arPipeline/wiki/arSave)
