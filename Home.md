@@ -19,7 +19,7 @@ The main idea is to have an overall system which lays the **foundation for the m
 
 [Nuke](https://github.com/alexanderrichter/arPipeline/wiki/Nuke-%5BarPipeline%5D)
 
-Houdini
+[Houdini](https://github.com/alexanderrichter/arPipeline/wiki/Houdini-%5BarPipeline%5D)
 
 
 ## **Quick Start**
