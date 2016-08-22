@@ -2,14 +2,43 @@
 
 ![Formats](https://cloud.githubusercontent.com/assets/9514022/17872961/1965a752-68c3-11e6-911d-91db19abac6f.png)
 
+* english
+* use camelCase (ragingBull)
+* no space ( ) instead underline (_)
+* task are in UPPERCASE (RIG)
+* versions are a v with 3 digits (v001)
+* names are initials (arichter -> ar)
+* no comments
+
+### ASSET
+* assetName_TASK_version_name.format
+* cat_RIG_v001_ar.mb
+
+### SHOT
+* assetName_TASK_version_name.format
+* s010_LIGHT_v001_ar.mb
+
+> * shots are counted in 10 steps. inbetweens start with 5 (s045) and then above (s046) and bellow (s044).
+> * shots start with a _s_ (to avoid software conflicts & differentiate to others)
+
+### RENDER
+* fileName_aov.frame.format
+* s010_RIG_v001_ar_beauty.0001.exr
+
+### TEXTURES
+> All textures are linear (LIN).
+
 **8 bit tiff**
 * diff  - diffuse
 * diffR - diffuse roughtness
 
+* sss  - subsurface scattering color
 * sssW - subsurface scattering weight
 
 * spec  - specular color (mostly metal)
 * specR - specular roughtness
+* spec2  - specular color 2
+* specR2 - specular roughtness 2
 
 * bump  - bump map
 * norm  - normal map
@@ -22,4 +51,3 @@
 * disp  - displacement
 * vdm   - vector displacement
 
-All texture files need to be linear (LIN).
