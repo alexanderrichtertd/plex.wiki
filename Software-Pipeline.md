@@ -5,4 +5,4 @@ To keep the process consistent, understandable and connected.
 
 * software (+ version) handles task
 * formats between softwares
-* renderer + plugins (+ version)
+* renderer and plugins (+ version)
