@@ -17,7 +17,7 @@
  * load existing comps
  * get an overview
 
-* arWrite (see below)
+* [arWrite](https://github.com/alexanderrichter/arPipeline/wiki/Nuke-%5BarPipeline%5D#arwrite-alt--w)
 * Nodes (all gizmos in the nuke/gizmo folder)
 
 * Plugins
