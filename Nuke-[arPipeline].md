@@ -21,15 +21,13 @@
 * Nodes (all gizmos in the nuke/gizmo folder)
 
 * Plugins
- * rrSubmit (by Holger)
- * submit with bpWrite (Write_EXR, Write_JPG)
+ * rrSubmit ([Royal Render](http://www.royalrender.de/))
 
-* Renderthreads (by Vincent)
+* Renderthreads (by [Vincent Ullmann](http://www.vincentullmann.com/))
  * render with multiple threads
 
-* Report
- * Report Error
- * Make a Suggestion
+* [arReport](https://github.com/alexanderrichter/arPipeline/wiki/arReport)
+ * Report Error | Suggestion
 
 * Help
  * open wiki at your webbrowser
