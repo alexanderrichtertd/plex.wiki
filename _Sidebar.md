@@ -12,8 +12,8 @@
  
 **Software**
 * [Maya](https://github.com/alexanderrichter/arPipeline/wiki/Maya-%5BarPipeline%5D)
-* Houdini
 * [Nuke](https://github.com/alexanderrichter/arPipeline/wiki/Nuke-%5BarPipeline%5D)
+* [Houdini](https://github.com/alexanderrichter/arPipeline/wiki/Houdini)
 
 **Library**
 
