@@ -9,6 +9,12 @@
 
 ***
 
+### Outline
+
+![Maya Outline](https://cloud.githubusercontent.com/assets/9514022/17872957/15a6c614-68c3-11e6-9cc0-7d34a17a0680.png)
+***
+
+
 ### arAlembicExport
 ![arAlembicExport](https://cloud.githubusercontent.com/assets/9514022/17834407/4c5f40c6-673f-11e6-9c62-eb6e7b3052a8.PNG)
 * merged export (one file)
