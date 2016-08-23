@@ -1,5 +1,13 @@
 ![Folder Structure](https://cloud.githubusercontent.com/assets/9514022/17913288/3e6d3156-6999-11e6-87fb-b7ac78dce362.png)
 
+### Structure Type
+**(shot | assets based folder structure)**
+Easier to switch if the artist is working on more tasks in one shot/asset. Better for 3d generalists because everything of a shot | asset is in one place.
+
+**(task based folder structure)**
+Better for specialist teams where task are strictly divided so the artist has an easy "everything in one place" structure. The second benefit is less useless information because assets or shoots wouldn´t appear in the task if not needed.
+
+
 ### Directory
 1. **data | helper**
 
