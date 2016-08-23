@@ -17,5 +17,5 @@
 
 **Library**
 
-**Tipps & Tricks**
+**[Tips & Tricks](https://github.com/alexanderrichter/arPipeline/wiki/Tips-&-Tricks)**
 
