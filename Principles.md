@@ -1,8 +1,11 @@
 * **reuse**
-  * code - script & ui
+  * libraries
+  * reuse similar functionalities & ui
 
 * **independent (if possible)**
-  * path | software | OS
+  * (relative) paths
+  * software (maya, nuke, houdini ...) 
+  * OS (windows, linux, mac)
 
 * **easy to understand**
   * readability before complexity
