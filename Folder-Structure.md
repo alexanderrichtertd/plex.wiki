@@ -2,10 +2,10 @@
 
 ### Structure Type
 **(shot | assets based folder structure)**
-Easier to switch if the artist is working on more tasks in one shot/asset. Better for 3d generalists because everything of a shot | asset is in one place.
+Easier to switch if the artist is working on more tasks on one shot or asset. Better for generalists & smaller projects while everything is shot and asset based.
 
 **(task based folder structure)**
-Better for specialist teams where task are strictly divided so the artist has an easy "everything in one place" structure. The second benefit is less useless information because assets or shoots wouldn´t appear in the task if not needed.
+Better for specialist teams where task are strictly divided so the artist has an easy "_everything in one place_" structure. It has also less useless information because assets and shots wouldn´t appear in unrelated tasks.
 
 
 ### Directory
