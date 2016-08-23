@@ -10,11 +10,13 @@ The main idea is to have an overall system which lays the **foundation for the m
 ## Features
 * vfx, animation (& game) production management system
 * file and folder management (create | save | load)
-* settings (overall | project)
-* libraries (api | img | user | shot)
+* flexible, portable, multi functional project environment
+* additional libraries (api | img | user | shot)
 * workflow tracking & reporting
 
 ## **How to use arPipeline?**
+arPipeline connects a variety of software packages working symbiotically together.
+  
 [Maya](https://github.com/alexanderrichter/arPipeline/wiki/Maya-%5BarPipeline%5D)
 
 [Nuke](https://github.com/alexanderrichter/arPipeline/wiki/Nuke-%5BarPipeline%5D)
@@ -23,4 +25,6 @@ The main idea is to have an overall system which lays the **foundation for the m
 
 
 ## **Quick Start**
-Not possible at the moment.
+1. Define the settings for your pipeline (settings.py)
+1. Copy project_pipeline into your project folder
+1. Customize projects_settings.py
