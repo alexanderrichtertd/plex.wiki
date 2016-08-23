@@ -1,8 +1,8 @@
 **[Introduction](https://github.com/alexanderrichter/arPipeline/wiki)**
 * [Principles](https://github.com/alexanderrichter/arPipeline/wiki/Principles)
+* [Folder Structure](https://github.com/alexanderrichter/arPipeline/wiki/Folder-Structure)
 
 **Basics**
-* [Folder Structure](https://github.com/alexanderrichter/arPipeline/wiki/Folder-Structure)
 * [Software Pipeline](https://github.com/alexanderrichter/arPipeline/wiki/Software-Pipeline)
 * [Naming Convention](https://github.com/alexanderrichter/arPipeline/wiki/Naming-Convention)
 
