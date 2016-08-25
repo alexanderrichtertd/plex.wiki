@@ -9,8 +9,9 @@
 **How to**
 * Model
 * Texture
-* Look Dev
 * Animate
+* Rig
+* Look Dev
 * Light
 * FX
 * Render
