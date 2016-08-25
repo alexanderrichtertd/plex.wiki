@@ -7,43 +7,32 @@ Easier to switch if the artist is working on more tasks on one shot or asset. Be
 **(task based folder structure)**
 Better for specialist teams where task are strictly divided so the artist has an easy "_everything in one place_" structure. It has also less useless information because assets and shots wouldn´t appear in unrelated tasks.
 
-
 ### Directory
-1. **data | helper**
+* **PIPELINE** - custom settings, plugins & scripts for the show
 
- * pipeline (plugins, scripts ...)
- * user space (private space to save junk and test)
- * footage (live footage, hdri, useful textures ...)
+* **USER** - private space to save junk and test
+ * arichter
 
-2. **preproduction**
+* **FOOTAGE** - hdri, procedural or common textures
 
- * animatic
+* **PREPRODUCTION**
  * reference
+ * animatic
  * storyboard
  * research
- * concept/mood
+ * concept art
  * script
 
-3. **production**
+* **ASSETS** 
+ * Modeling, Rigging, Texturing, Shading
 
- * assets (char, prop, asset)
- * shots (010, 020 ...)
+* **SHOTS** (s010, s020 ...)
+ * Animation, Lighting, FX, Rendering, Compositing
 
-4. **postproduction**
-
- * compositing
- * editing
- * currentCut
+* **EDIT**
+ * edit
+ * mov
  * final (every format of the final product)
-
-5. **planning**
- 
- * ePro
- * presentation (weekly ..)
- * planning
- * makingOf
- * promo
- * festival
 
 
 ### Labor structure
