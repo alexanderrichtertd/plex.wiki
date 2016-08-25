@@ -6,6 +6,16 @@
 * [Software Pipeline](https://github.com/alexanderrichter/arPipeline/wiki/Software-Pipeline)
 * [Naming Convention](https://github.com/alexanderrichter/arPipeline/wiki/Naming-Convention)
 
+**How to**
+* Model
+* Texture
+* Look Dev
+* Animate
+* Light
+* FX
+* Render
+* Comp
+
 **Utilities**
 * [arSave/-Load](https://github.com/alexanderrichter/arPipeline/wiki/arSave)
 * [arReport](https://github.com/alexanderrichter/arPipeline/wiki/arReport)
