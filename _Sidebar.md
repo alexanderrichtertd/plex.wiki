@@ -7,15 +7,17 @@
 * [Naming Convention](https://github.com/alexanderrichter/arPipeline/wiki/Naming-Convention)
 
 **How to**
-* Model
-* Texture
-* Animate
-* Rig
-* Look Dev
-* Light
+* GEO
+* TEX
+* ANIM
+* RIG
+* SHD
+* LGT
 * FX
-* Render
-* Comp
+* RENDER
+* COMP
+* EDIT
+* GRADE
 
 **Utilities**
 * [arSave/-Load](https://github.com/alexanderrichter/arPipeline/wiki/arSave)
