@@ -24,11 +24,11 @@ Better for specialist teams where task are strictly divided so the artist has an
  * script
 
 * **ASSETS** 
- * AssetName 
+ * assetName 
     * MODEL, RIG, TEX, SHD
 
 * **SHOTS** (s010, s020 ...)
- * s010_ShotName
+ * s010_shotName
    * ANIM, LIGHT, FX, COMP
 
 * **RENDER**
