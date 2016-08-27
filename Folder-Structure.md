@@ -15,7 +15,7 @@ Better for specialist teams where task are strictly divided so the artist has an
 
 * **FOOTAGE** - hdri, procedural or common textures
 
-* **PREPRODUCTION**
+* **PRE**
  * reference
  * animatic
  * storyboard
@@ -24,14 +24,23 @@ Better for specialist teams where task are strictly divided so the artist has an
  * script
 
 * **ASSETS** 
- * Modeling, Rigging, Texturing, Shading
+ * AssetName 
+    * MODEL, RIG, TEX, SHD
 
 * **SHOTS** (s010, s020 ...)
- * Animation, Lighting, FX, Rendering, Compositing
+ * s010_ShotName
+   * ANIM, LIGHT, FX, COMP
+
+* **RENDER**
+ * s010_shotName
+    * ANIM (playblasts), LIGHT, FX (tech render), COMP
 
 * **EDIT**
  * edit
- * mov
+    * sound
+    * music
+ * grade
+ * mov (edit & gradet movie files, like RENDER for the whole film)
  * final (every format of the final product)
 
 
