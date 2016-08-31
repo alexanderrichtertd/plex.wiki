@@ -1,27 +1,30 @@
 ![Naming Convention](https://cloud.githubusercontent.com/assets/9514022/17872964/1b3f8a16-68c3-11e6-93b8-85ba40977049.png)
 
 * english
-* use camelCase (ragingBull)
+* use camelCase (_ragingBull_)
 * no space ( ) instead underline (_)
 * task are in UPPERCASE (RIG)
 * versions are a v with 3 digits (v001)
-* names are initials (arichter -> ar)
+* names are initials (_arichter -> ar_)
 * no comments
 
+***
+
 ### ASSET
-* assetName_TASK_version_name.format
-* cat_RIG_v001_ar.mb
+* assetName_TASK_version_name.format  
+_cat_RIG_v001_ar.mb_
 
 ### SHOT
-* assetName_TASK_version_name.format
-* s010_LIGHT_v001_ar.mb
-
-> * shots are counted in 10 steps. inbetweens start with 5 (s045) and then above (s046) and bellow (s044).
-> * shots start with a _s_ (to avoid software conflicts & differentiate to others)
+* assetName_TASK_version_name.format  
+_s010_LIGHT_v001_ar.mb_
+ * shots are counted in 10 steps. inbetweens start with 5 (s045) and then above (s046) and bellow (s044).
+ * shots start with a _s_ (to avoid software conflicts & differentiate to others)
 
 ### RENDER
-* fileName_aov.frame.format
-* s010_RIG_v001_ar_beauty.0001.exr
+* fileName_aov.frame.format  
+_s010_RIG_v001_ar_beauty.0001.exr_
+
+***
 
 ### TEXTURES
 > All textures are linear (LIN).
@@ -29,18 +32,14 @@
 **8 bit tiff**
 * diff  - diffuse
 * diffR - diffuse roughtness
-
 * sss  - subsurface scattering color
-* sssW - subsurface scattering weight
-
-* spec  - specular color (mostly metal)
+* sssW - subsurface scattering weight  
+* spec  - specular color (_mostly metal_)
 * specR - specular roughtness
 * spec2  - specular color 2
-* specR2 - specular roughtness 2
-
+* specR2 - specular roughtness 2  
 * bump  - bump map
-* norm  - normal map
-
+* norm  - normal map  
 * trans - transparency
 * emis  - emission
 * mask  - mask
