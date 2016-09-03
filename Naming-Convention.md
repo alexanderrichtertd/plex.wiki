@@ -27,9 +27,8 @@
 
 ***
 ### TYPE
-*CAM - Camera
-
-*CHAR - Character
+* CAM - Camera
+* CHAR - Character
 * PROP - Prop
 * SET  - Set
 
