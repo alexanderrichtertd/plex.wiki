@@ -16,15 +16,22 @@
 * TEX  - Texturing
 * RIG  - Rigging
 * ANIM - Animating
+* FX   - Effects
 * LGT  - Lighting
-* REND - Rendering
-
+* REND - Rendering 
 * PRE  - PREVIZ
 * SLAP - SlapComp
 * COMP - Compositing
-
 * EDIT - Editing
 * GRAD - Grading
+
+***
+### TYPE
+*CAM - Camera
+
+*CHAR - Character
+* PROP - Prop
+* SET  - Set
 
 ***
 
