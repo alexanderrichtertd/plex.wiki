@@ -46,12 +46,13 @@ _s010_LIGHT_v001_ar.mb_
 
 ### RENDER
 * fileName_aov.frame.format  
-_s010_RIG_v001_ar_beauty.0001.exr_
+_s010_LGT_v001_ar_beauty.0001.exr_
 
 ***
 
 ### TEXTURES
-> All textures are linear (LIN).
+> All textures are linear (LIN).  
+> blueCar_DIFF_v001_ar.tif
 
 **8 bit tiff**
 * diff  - diffuse
