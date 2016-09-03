@@ -8,6 +8,24 @@
 * names are initials (_arichter -> ar_)
 * no comments
 
+
+***
+### TASK
+* GEO  - Modeling
+* SHD  - Shading
+* TEX  - Texturing
+* RIG  - Rigging
+* ANIM - Animating
+* LGT  - Lighting
+* REND - Rendering
+
+* PRE  - PREVIZ
+* SLAP - SlapComp
+* COMP - Compositing
+
+* EDIT - Editing
+* GRAD - Grading
+
 ***
 
 ### ASSET
