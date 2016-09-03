@@ -14,10 +14,10 @@
 * SHD
 * LGT
 * FX
-* RENDER
+* REND
 * COMP
 * EDIT
-* GRADE
+* GRAD
 
 **Utilities**
 * [arSave/-Load](https://github.com/alexanderrichter/arPipeline/wiki/arSave)
