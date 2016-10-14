@@ -1,7 +1,7 @@
 **[Introduction](https://github.com/alexanderrichter/arPipeline/wiki)**
 * [Principles](https://github.com/alexanderrichter/arPipeline/wiki/Principles)
 * [Pipeline Structure](https://github.com/alexanderrichter/arPipeline/wiki/Pipeline-Structure)
-* [Folder Structure](https://github.com/alexanderrichter/arPipeline/wiki/Folder-Structure)
+* [Folder Structure](https://github.com/alexanderrichter/arPipeline/wiki/Project Structure)
 
 **Basics**
 * [Software Pipeline](https://github.com/alexanderrichter/arPipeline/wiki/Software-Pipeline)
