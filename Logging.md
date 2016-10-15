@@ -1,4 +1,4 @@
-![Logging](https://cloud.githubusercontent.com/assets/9514022/19410884/fe89dfbc-92f6-11e6-882d-4a03e1d74b3d.png)
+![Logging](https://cloud.githubusercontent.com/assets/9514022/19410899/44f17ad2-92f7-11e6-90e9-70a454864452.png)
 
 > import os   
 > import logging   
