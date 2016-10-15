@@ -1,6 +1,6 @@
 ![Logging](https://cloud.githubusercontent.com/assets/9514022/19410899/44f17ad2-92f7-11e6-90e9-70a454864452.png)
 
-## LOG
+# LOG
 
 ### IMPORT
 Add this snippet into your script to use the pipeline log system. 
@@ -16,7 +16,7 @@ The logging system is adapted from the python logging with custom settings and a
 > LOG.info/debug/warning/critical(STRING)   
 > LOG.error(STRING, exc_info=True)
 
-## DEBUG
+# DEBUG
 The path to the log files is in the data folder in dependence of the software and script you are using:
 > `$pipeline/data/$software/$script.log`   
 > WINDOWS: $pipeline\data\maya\saveScript.log     
