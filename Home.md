@@ -1,4 +1,4 @@
-![arPipeline](https://cloud.githubusercontent.com/assets/9514022/19410819/82ed69ec-92f5-11e6-8615-360a6bf622ac.png)
+![arPipeline](https://cloud.githubusercontent.com/assets/9514022/19410922/9ad89656-92f7-11e6-870b-96b7bb237e3c.png)
 
 ## **What is arPipeline?**
 **arPipeline** is an advanced **Animation and VFX pipeline** which manages important workflows during production.
