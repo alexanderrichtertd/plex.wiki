@@ -30,7 +30,7 @@
 * [Houdini](https://github.com/alexanderrichter/arPipeline/wiki/Houdini-%5BarPipeline%5D)
 
 **Library**
-* [libLog](https://github.com/alexanderrichter/arPipeline/wiki/Logging)
+* [libLog](https://github.com/alexanderrichter/arPipeline/wiki/libLog)
 
 **[Tips & Tricks](https://github.com/alexanderrichter/arPipeline/wiki/Tips-&-Tricks)**
 
