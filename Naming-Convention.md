@@ -1,4 +1,4 @@
-![Naming Convention](https://cloud.githubusercontent.com/assets/9514022/17872964/1b3f8a16-68c3-11e6-93b8-85ba40977049.png)
+![Naming Convention](https://cloud.githubusercontent.com/assets/9514022/19417267/01745d9e-93a9-11e6-9af7-a9fd316301a1.png)
 
 * english
 * use camelCase (_ragingBull_)
@@ -6,7 +6,7 @@
 * task are in UPPERCASE (RIG)
 * versions are a v with 3 digits (v001)
 * names are initials (_arichter -> ar_)
-* no comments
+* no comments in file name
 
 
 ***
@@ -27,10 +27,11 @@
 
 ***
 ### TYPE
-* CAM - Camera
 * CHAR - Character
 * PROP - Prop
-* SET  - Set
+* SET  - Set   
+* CAM - Camera
+* CRP - Group
 
 ***
 
