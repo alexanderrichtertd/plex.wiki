@@ -1,4 +1,4 @@
-![Naming Convention](https://cloud.githubusercontent.com/assets/9514022/19417297/d2dde760-93a9-11e6-9362-b4303ad1692f.png)
+![Naming Convention](https://cloud.githubusercontent.com/assets/9514022/19417394/05729318-93ac-11e6-8c7c-a1b4f9fda79e.png)
 
 * english
 * use camelCase (_ragingBull_)
@@ -10,7 +10,7 @@
 
 
 ***
-### TASK
+## TASK
 * GEO  - Modeling
 * SHD  - Shading
 * TEX  - Texturing
@@ -26,7 +26,7 @@
 * GRAD - Grading
 
 ***
-### TYPE
+## TYPE
 * CHAR - Character
 * PROP - Prop
 * SET  - Set   
@@ -49,26 +49,33 @@ _s010_LIGHT_v001_ar.mb_
 * fileName_aov.frame.format  
 _s010_LGT_v001_ar_beauty.0001.exr_
 
+### SCENE
+CAM_GRP  
+	- s010_CAM(_extra)   
+ASSET_GRP   
+	- assetName   
+LGT_GRP   
+	- key_LGT(_extra)   
 ***
 
-### TEXTURES
+## TEXTURES
 > All textures are linear (LIN).  
 > blueCar_DIFF_v001_ar.tif
 
 **8 bit tiff**
-* diff  - diffuse
-* diffR - diffuse roughtness
-* sss  - subsurface scattering color
-* sssW - subsurface scattering weight  
-* spec  - specular color (_mostly metal_)
-* specR - specular roughtness
+* diff   - diffuse
+* diffR  - diffuse roughtness
+* sss    - subsurface scattering color
+* sssW   - subsurface scattering weight  
+* spec   - specular color (_mostly metal_)
+* specR  - specular roughtness
 * spec2  - specular color 2
-* specR2 - specular roughtness 2  
-* bump  - bump map
-* norm  - normal map  
-* trans - transparency
-* emis  - emission
-* mask  - mask
+* spec2R - specular roughtness 2  
+* bump   - bump map
+* norm   - normal map  
+* trans  - transparency
+* emis   - emission
+* mask   - mask
 
 **16 bit exr**
 * disp  - displacement
