@@ -4,17 +4,21 @@
 
 ### IMPORT
 Add this snippet into your script to use the pipeline log system. 
-> import os   
-> import logging   
-> import libLog  
+```python
+import os   
+import logging   
+import libLog  
 
-> TITLE = os.path.splitext(os.path.basename(__file__))[0]   
-> LOG   = libLog.initLog(script=TITLE, level=logging.INFO)
+TITLE = os.path.splitext(os.path.basename(__file__))[0]   
+LOG   = libLog.initLog(script=TITLE, level=logging.INFO)
+```
   
 ### USE
 The logging system is adapted from the python logging with custom settings and additions.      
-> LOG.info/debug/warning/critical(STRING)   
-> LOG.error(STRING, exc_info=True)
+```python
+LOG.info/debug/warning/critical(STRING)   
+LOG.error(STRING, exc_info=True)
+```
 
 # DEBUG
 The path to the log files is in the data folder in dependence of the software and script you are using:
