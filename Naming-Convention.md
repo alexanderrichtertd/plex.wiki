@@ -11,27 +11,35 @@
 
 ***
 ## TASK
-* GEO  - Modeling
-* SHD  - Shading
-* TEX  - Texturing
-* RIG  - Rigging
-* ANIM - Animating
-* FX   - Effects
-* LGT  - Lighting
-* REND - Rendering 
-* PRE  - PREVIZ
-* SLAP - SlapComp
-* COMP - Compositing
-* EDIT - Editing
-* GRAD - Grading
+short | long
+------------ | -------------
+GEO  | Modeling
+SHD  | Shading
+TEX  | Texturing
+RIG  | Rigging
+ANIM | Animating
+FX   | Effects
+LGT  | Lighting
+REND | Rendering
+| 
+PRE  | PREVIZ
+SLAP | SlapComp
+COMP | Compositing
+|
+EDIT | Editing
+GRAD | Grading
 
 ***
 ## TYPE
-* CHAR - Character
-* PROP - Prop
-* SET  - Set   
-* CAM - Camera
-* CRP - Group
+short | long
+------------ | -------------
+CHAR | Character
+PROP | Prop
+SET  | Set  
+| 
+CAM | Camera
+|
+GRP | Group
 
 ***
 
@@ -62,22 +70,32 @@ LGT_GRP
 > All textures are linear (LIN).  
 > blueCar_DIFF_v001_ar.tif
 
-**8 bit tiff**
-* diff   - diffuse
-* diffR  - diffuse roughtness
-* sss    - subsurface scattering color
-* sssW   - subsurface scattering weight  
-* spec   - specular color (_mostly metal_)
-* specR  - specular roughtness
-* spec2  - specular color 2
-* spec2R - specular roughtness 2  
-* bump   - bump map
-* norm   - normal map  
-* trans  - transparency
-* emis   - emission
-* mask   - mask
+**8 bit tiff** 
+  
+short | long
+------------ | -------------
+diff   | diffuse
+diffR  | diffuse roughness
+|
+sss    | subsurface scattering color
+sssW   | subsurface scattering weight 
+| 
+spec   | specular color (_mostly metal_)
+specR  | specular roughness
+spec2  | specular color 2
+spec2R | specular roughness2
+|  
+bump   | bump map
+norm   | normal map  
+|
+trans  | transparency
+emis   | emission
+mask   | mask
 
 **16 bit exr**
-* disp  - displacement
-* vdm   - vector displacement
+
+short | long
+------------ | -------------
+disp  | displacement
+vdm   | vector displacement
 
