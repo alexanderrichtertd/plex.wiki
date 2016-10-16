@@ -10,11 +10,11 @@ The main idea is to have an overall system which lays the **foundation for the m
 ![arPipeline - Structure](https://cloud.githubusercontent.com/assets/9514022/19417137/4d8f46d4-93a5-11e6-8aac-4d84ff17943c.png)
 
 ## Features
-* vfx, animation (& game) production management system
-* file and folder management (create | save | load)
-* flexible, portable, multi functional project environment
-* additional libraries (api | img | user | shot)
-* workflow tracking & reporting
+- [x] vfx, animation (& game) production management system
+- [x] file and folder management (create | save | load)
+- [x] flexible, portable, multi functional project environment
+- [x] additional libraries (api | img | user | shot)
+- [x] workflow tracking & reporting
 
 ## **How to use arPipeline?**
 arPipeline connects a variety of software packages working symbiotically together.
