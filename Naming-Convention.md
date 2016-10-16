@@ -1,4 +1,4 @@
-![Naming Convention](https://cloud.githubusercontent.com/assets/9514022/19417267/01745d9e-93a9-11e6-9af7-a9fd316301a1.png)
+![Naming Convention](https://cloud.githubusercontent.com/assets/9514022/19417297/d2dde760-93a9-11e6-9362-b4303ad1692f.png)
 
 * english
 * use camelCase (_ragingBull_)
