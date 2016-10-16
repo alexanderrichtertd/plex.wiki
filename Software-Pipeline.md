@@ -1,4 +1,4 @@
-![Software Pipeline](https://cloud.githubusercontent.com/assets/9514022/17873426/ccc95b20-68c5-11e6-96bb-d9b090a3d244.png)
+![Software Pipeline](https://cloud.githubusercontent.com/assets/9514022/19417176/681c1742-93a6-11e6-8f79-5393f3d5514c.png)
 
 The software pipeline manages the **overall connection** between the different states and **tasks** of a production.
 To keep the process consistent, understandable and connected. 
