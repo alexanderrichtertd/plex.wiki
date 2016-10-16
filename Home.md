@@ -7,6 +7,8 @@ The basic idea is to handle the file and folder **structure** work, **setup** ba
 
 The main idea is to have an overall system which lays the **foundation for the modular scripts** that are plugged into arPipeline and add to its functionality and overall awesomeness.    
 
+![arPipeline - Structure](https://cloud.githubusercontent.com/assets/9514022/19417137/4d8f46d4-93a5-11e6-8aac-4d84ff17943c.png)
+
 ## Features
 * vfx, animation (& game) production management system
 * file and folder management (create | save | load)
