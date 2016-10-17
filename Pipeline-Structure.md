@@ -7,11 +7,10 @@ Saves all the user data. (will be replaced with a data system like Shotgun & fTr
 Info loggings will be saved here. While the DEBUG logs are saved localy [\[libLog\]](https://github.com/alexanderrichter/arPipeline/wiki/libLog).
 
 * **report**
-Currently saves the report images here while the report is saved in Git as Issue. [\[libReport\]](https://github.com/alexanderrichter/arPipeline/wiki/libReport).   
+Currently saves the report images here while the report is saved in Git as Issue [\[libReport\]](https://github.com/alexanderrichter/arPipeline/wiki/libReport).   
 
 ## lib   
 Important script independent methods are saved here.
-* **libFunc**  
 
 ## img
 All the images for buttons, icons and labels are here.
