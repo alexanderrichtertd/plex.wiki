@@ -6,11 +6,10 @@
 Add this snippet into your script to use the pipeline log system. 
 ```python
 import os   
-import logging   
 import libLog  
 
 TITLE = os.path.splitext(os.path.basename(__file__))[0]   
-LOG   = libLog.initLog(script=TITLE, level=logging.INFO)
+LOG   = libLog.initLog(script=TITLE)
 ```
   
 ### USE
