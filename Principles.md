@@ -15,4 +15,4 @@
   * but not exclude with full functionality
 
 * **specific before general**
-  * project settings before pipeline settings
+  * project settings before pipeline 
