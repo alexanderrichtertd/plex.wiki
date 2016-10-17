@@ -3,10 +3,10 @@
 * english
 * use camelCase (_ragingBull_)
 * no space ( ) instead underline (_)
-* task are in UPPERCASE (RIG)
+* tasks are in UPPERCASE (RIG)
 * versions are a v with 3 digits (v001)
 * names are initials (_arichter -> ar_)
-* no comments in file name
+* no comments in the file name
 
 
 ***
