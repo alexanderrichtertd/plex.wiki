@@ -27,6 +27,5 @@ arPipeline connects a variety of software packages working symbiotically togethe
 
 
 ## **Quick Start**
-1. Define the settings for your pipeline (settings.py)
 1. Copy project_pipeline into your project folder
-1. Customize projects_settings.py
+1. Define the settings for your pipeline (getProject.py)
