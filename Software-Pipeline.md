@@ -3,6 +3,23 @@
 The software pipeline manages the **overall connection** between the different states and **tasks** of a production.
 To keep the process consistent, understandable and connected. 
 
-* software (+ version) handles task
-* formats between softwares
-* renderer and plugins (+ version)
+## SOFTWARE
+- [x] version (Maya 2015) 
+- [x] handles (+-5)
+- [x] task
+- [x] format (in & out)
+
+## FORMATS
+TASK   | INPUT   | OUTPUT
+-------|---------|-------
+GEO    |  .abc   | .mb
+TEX    |  .abc   | .tiff (8 bit) / .exr (16 bit)
+RIG    |  .mb    | .mb
+ANIM   |  .mb    | .mb / .abc
+SHD    |  .mb    | .mb
+LGT    |  .mb    | .mb
+RENDER |  .mb    | .exr (16 bit)
+
+## PLUGINS
+- [x] renderer (+ version)
+- [x] others (+ version)
