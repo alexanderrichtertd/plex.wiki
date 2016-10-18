@@ -4,12 +4,12 @@
   * libraries
   * reuse similar functionalities & ui
 
-* **independent (if possible)**
+* **independent**
   * relative paths
   * software (maya, nuke, houdini ...) 
   * OS (windows, linux, mac)
 
-* **easy to understand**
+* **understandable**
   * readability before complexity
 
 * **closed modular** 
@@ -19,5 +19,5 @@
 * **specific before general**
   * project settings before pipeline 
 
-* **Explicit over implicit**
+* **explicit over implicit**
   * from PySide import QtGui (instead *)
