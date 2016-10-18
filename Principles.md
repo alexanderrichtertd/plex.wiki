@@ -1,4 +1,4 @@
-![Principles](https://cloud.githubusercontent.com/assets/9514022/19488203/208df9a6-9566-11e6-8929-8b0984a990c5.png)
+![Principles](https://cloud.githubusercontent.com/assets/9514022/19488239/4c3822e8-9566-11e6-8e10-cee6c4da123d.png)
 
 * **reuse**
   * libraries
