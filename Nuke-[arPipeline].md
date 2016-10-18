@@ -1,7 +1,4 @@
-![Nuke Video](https://cloud.githubusercontent.com/assets/9514022/17834334/6e6bca94-673b-11e6-83bc-a35af0d7c45d.png)
-
-[Nuke Tutorial Video](https://vimeo.com/148166022)
-
+[<img src="https://cloud.githubusercontent.com/assets/9514022/19487549/a8186bb6-9563-11e6-8cdc-71904aca9587.png">](https://vimeo.com/148166022)
 
 ***
 ### Toolbar
