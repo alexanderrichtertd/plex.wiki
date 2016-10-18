@@ -1,4 +1,4 @@
-[<img src="https://cloud.githubusercontent.com/assets/9514022/19487549/a8186bb6-9563-11e6-8cdc-71904aca9587.png">](https://vimeo.com/148166022)
+[<img src="https://cloud.githubusercontent.com/assets/9514022/19487663/042e8dae-9564-11e6-8638-33f5c9089e8d.png">](https://vimeo.com/148166022)
 
 ***
 ### Toolbar
