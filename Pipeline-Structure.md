@@ -1,3 +1,5 @@
+![Pipeline Structure](https://cloud.githubusercontent.com/assets/9514022/19417137/4d8f46d4-93a5-11e6-8aac-4d84ff17943c.png)
+
 ## data   
 All temporary or long time data and images are saved here.
 * **user**  
