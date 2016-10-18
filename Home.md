@@ -25,6 +25,11 @@ arPipeline connects a variety of software packages working symbiotically togethe
 
 [Houdini](https://github.com/alexanderrichter/arPipeline/wiki/Houdini-%5BarPipeline%5D)
 
+## **Projects**
+- [Breaking Point] (https://vimeo.com/178452618)   
+VFX short film 2016
+- [Elemental (Nuke Pipeline)]()   
+VFX short film 2016 ([FMX](http://fmx.de/) Trailer 2017)
 
 ## **Quick Start**
 1. Copy project_pipeline into your project folder
