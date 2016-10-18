@@ -1,3 +1,5 @@
+![Principles](https://cloud.githubusercontent.com/assets/9514022/19488055/97c3d910-9565-11e6-82d1-a55887590ef1.png)
+
 * **reuse**
   * libraries
   * reuse similar functionalities & ui
