@@ -8,14 +8,12 @@ Easier to switch if the artist is working on more tasks on one shot or asset. Be
 Better for specialist teams where task are strictly divided so the artist has an easy "_everything in one place_" structure. It has also less useless information because assets and shots wouldn´t appear in unrelated tasks.
 
 ## Directory
-* **PIPELINE** - custom settings, plugins & scripts for the show
+* **00_PIPELINE** - custom settings, plugins & scripts for the show
 
-* **USER** - private space to save junk and test
+* **05_USER** - private space to save junk and test
  * arichter
 
-* **FOOTAGE** - hdri, procedural or common textures
-
-* **PRE**
+* **10_PRE**
  * reference
  * animatic
  * storyboard
@@ -23,19 +21,21 @@ Better for specialist teams where task are strictly divided so the artist has an
  * concept art
  * script
 
-* **ASSETS** 
+* **20_FOOTAGE** - hdri, procedural or common textures
+
+* **30_ASSETS** 
  * assetName 
     * MODEL, RIG, TEX, SHD
 
-* **SHOTS** (s010, s020 ...)
+* **40_SHOTS** (s010, s020 ...)
  * s010_shotName
    * ANIM, LIGHT, FX, COMP
 
-* **RENDER**
+* **45_RENDER**
  * s010_shotName
     * ANIM (playblasts), LIGHT, FX (tech render), COMP
 
-* **EDIT**
+* **50_POST**
  * edit
     * sound
     * music
