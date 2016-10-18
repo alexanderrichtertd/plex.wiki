@@ -9,6 +9,7 @@ The main idea is to have an overall system which lays the **foundation for the m
 
 ![arPipeline - Structure](https://cloud.githubusercontent.com/assets/9514022/19417137/4d8f46d4-93a5-11e6-8aac-4d84ff17943c.png)
 
+
 ## Features
 - [x] vfx, animation (& game) production management system
 - [x] file and folder management (create | save | load)
@@ -16,20 +17,13 @@ The main idea is to have an overall system which lays the **foundation for the m
 - [x] additional libraries (api | img | user | shot)
 - [x] workflow tracking & reporting
 
-## **How to use arPipeline?**
-arPipeline connects a variety of software packages working symbiotically together.
-  
-[Maya](https://github.com/alexanderrichter/arPipeline/wiki/Maya-%5BarPipeline%5D)
-
-[Nuke](https://github.com/alexanderrichter/arPipeline/wiki/Nuke-%5BarPipeline%5D)
-
-[Houdini](https://github.com/alexanderrichter/arPipeline/wiki/Houdini-%5BarPipeline%5D)
 
 ## **Projects**
 - [Breaking Point] (https://vimeo.com/178452618)   
 VFX short film 2016
-- [Elemental (Nuke Pipeline)]()   
+- Elemental (Nuke Pipeline)   
 VFX short film 2016 ([FMX](http://fmx.de/) Trailer 2017)
+
 
 ## **Quick Start**
 1. Copy project_pipeline into your project folder
