@@ -14,9 +14,9 @@ TASK   | INPUT   | OUTPUT
 -------|---------|-------
 GEO    |  .abc   | .mb
 TEX    |  .abc   | .tiff (8 bit) / .exr (16 bit)
+SHD    |  .mb    | .mb
 RIG    |  .mb    | .mb
 ANIM   |  .mb    | .mb / .abc
-SHD    |  .mb    | .mb
 LGT    |  .mb    | .mb
 RENDER |  .mb    | .exr (16 bit)
 
