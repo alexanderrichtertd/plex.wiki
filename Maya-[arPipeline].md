@@ -1,4 +1,4 @@
-[<img src="https://cloud.githubusercontent.com/assets/9514022/19487656/fe6922d0-9563-11e6-87c2-957b75565e47.png">](https://vimeo.com/173143116)
+[<target="_blank"> <img src="https://cloud.githubusercontent.com/assets/9514022/19487656/fe6922d0-9563-11e6-87c2-957b75565e47.png">](https://vimeo.com/173143116)
 
 
 ***
