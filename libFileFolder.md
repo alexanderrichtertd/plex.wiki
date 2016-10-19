@@ -17,10 +17,12 @@ string openFolder(STRING path)
 #         exclude str/strList. "__init__.py" | "__init__" | ["btnReport48", "btnHelp48"]
 #
 # @RETURN stringList.
-string[] getFileList(STRING path, STRING fileType='*', BOOLEAN extension=False, STRING exclude='*')
+string[] getFileList(STRING path, 
+                     STRING fileType='*', 
+                     BOOLEAN extension=False, 
+                     STRING exclude='*')
 
 
-##
 # @BRIEF  GET ALL subfolders in the path
 string[] getDeepFolderList(STRING path)
 ```
