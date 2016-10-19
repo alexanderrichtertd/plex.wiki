@@ -1,12 +1,14 @@
 Functions to handle button images, icons and images.
 
 ```python
+import libImg
+
 # @BRIEF  get the img/icon for your btn/lbl of the project or master pipeline
 #
-# @PARAM  name string. folder and name of the image
+# @PARAM  STRING name. folder and name of the image
 #
-# @RETURN string. image path
-STRING getImg(name = "btn/btnHelp48")
+# @RETURN STRING. image path
+STRING getImgPath(name = "btn/btnHelp48")
 
 
 # @BRIEF  gets path to report image
