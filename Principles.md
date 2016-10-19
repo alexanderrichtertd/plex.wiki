@@ -5,19 +5,23 @@
   * reuse similar functionalities & ui
 
 * **independent**
+  * size
+  * project
   * relative paths
   * software (maya, nuke, houdini ...) 
   * OS (windows, linux, mac)
 
 * **understandable**
+  * structure
   * readability before complexity
 
 * **closed modular** 
   * add | change | delete without breaking
-  * not exclude full functionaly
+  * can't exclude full functionaly
 
 * **specific before general**
   * project settings before pipeline 
 
 * **explicit over implicit**
+  * libImg.getImg() (instead getImgPath())
   * from PySide import QtGui (instead *)
