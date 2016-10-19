@@ -13,7 +13,7 @@ STRING addEnvnVar(var, content)
 VOID getHelp(title="")
 
 
-# @BRIEF  gives back the time difference of processes
+# @BRIEF  gives back the time iterations of processes
 #
 # @PARAM  func func. tested function
 #         iter int. iterations
