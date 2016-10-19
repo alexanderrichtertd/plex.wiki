@@ -4,13 +4,13 @@ Helps with common functions.
 # @BRIEF  creates or add enviroment variable
 #
 # @PARAM  STRING var, STRING content
-string addEnvnVar(var, content):
+STRING addEnvnVar(var, content)
 
 
 # @BRIEF  gets the help link
 #
 # @PARAM  STRING title.
-void getHelp(title="")
+VOID getHelp(title="")
 
 
 # @BRIEF  gives back the time difference of processes
@@ -18,4 +18,4 @@ void getHelp(title="")
 # @PARAM  func func. tested function
 #         iter int. iterations
 #         data str. test parameter for func
-string getProcessTime(DEF func, INT iter, PARAMETER data)
+STRING getProcessTime(DEF func, INT iter, PARAMETER data)
