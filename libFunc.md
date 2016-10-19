@@ -1,6 +1,8 @@
 Helps with common functions.
 
 ```python
+import libFunc
+
 # @BRIEF  creates or add enviroment variable
 #
 # @PARAM  STRING var, STRING content
