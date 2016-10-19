@@ -31,6 +31,7 @@
 
 **Library**
 * [libLog](https://github.com/alexanderrichter/arPipeline/wiki/libLog)
+* [libFileFolder](https://github.com/alexanderrichter/arPipeline/wiki/libFileFolder)
 
 **[Tips & Tricks](https://github.com/alexanderrichter/arPipeline/wiki/Tips-&-Tricks)**
 
