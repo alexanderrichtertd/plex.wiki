@@ -6,20 +6,20 @@ Functions to handle button images, icons and images.
 # @PARAM  name string. folder and name of the image
 #
 # @RETURN string. image path
-string getImg(name = "btn/btnHelp48")
+STRING getImg(name = "btn/btnHelp48")
 
 
 # @BRIEF  gets path to report image
-string getReportImg(reportImgPath, image = False)
+STRING getReportImg(reportImgPath, image = False)
 
 
 # @BRIEF  sets user image to label
 #
 # @PARAM  QLabel imgObj, STRING userId
-void setUserImg (QLabel imgObj, STRING userId = "")
+VOID setUserImg (QLabel imgObj, STRING userId = "")
 
 
 # @BRIEF  removes temp image
-string rmTmpImg()
+STRING rmTmpImg()
 
 ```
