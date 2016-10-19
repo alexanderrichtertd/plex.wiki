@@ -1,6 +1,8 @@
 Handles file and folder search, open and creation.
 
 ```python
+import libFileFolder
+
 # @BRIEF  creates a folder, checks if it already exists, 
 #         creates the folder above if the path is a file
 VOID createFolder(STRING path)
