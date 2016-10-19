@@ -31,6 +31,7 @@
 
 **Library**
 * [libLog](https://github.com/alexanderrichter/arPipeline/wiki/libLog)
+* [libFunc](https://github.com/alexanderrichter/arPipeline/wiki/libFunc)
 * [libFileFolder](https://github.com/alexanderrichter/arPipeline/wiki/libFileFolder)
 * [libImg](https://github.com/alexanderrichter/arPipeline/wiki/libImg)
 
