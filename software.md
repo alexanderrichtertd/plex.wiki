@@ -1,5 +1,0 @@
-Maya
-
-Nuke
-
-Houdini
