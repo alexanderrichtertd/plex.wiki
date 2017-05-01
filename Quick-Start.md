@@ -4,9 +4,10 @@
 
 > Use [pip](https://pypi.python.org/pypi/pip) (package manager) for an easy install.
 
-## 2. pipeline and project
-1. **Download** and **Copy** pipeline to your pipeline path
-2. **Download** and **Copy** [project](https://github.com/richteralexander/arProject) to your project path
+
+## 2. setup
+1. **Download** and **copy** plex to your (master) pipeline path
+2. **Download** and **copy** [project](https://github.com/richteralexander/arProject) to your project path
 
 
 ## 3. master pipeline
@@ -15,11 +16,13 @@
  - project.yml
  - software.yml  
 
+
 ## 4. project pipeline
 1. copy **$pipeline/data** to **$project/pipeline/data** path    
 2. set $project/pipeline PATHs: _$pipeline/data/pipeline.yml_   
 3. set $project path: _$pipeline/data/project/default/project.yml_    
-4. create folder and file at the same path location to overwrite the master scripts
+4. To overwrite scripts in the project: create the folder and file at the same path location
+
 
 ## 5. start software
 1. create shortcuts: $pipeline/data/exe    
