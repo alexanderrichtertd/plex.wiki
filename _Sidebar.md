@@ -54,5 +54,5 @@
 ***
 
 ## arPipeline (history)
-* [Maya](https://github.com/richteralexander/plex/wiki/Maya)
-* [Nuke](https://github.com/richteralexander/plex/wiki/Nuke)
+* [Maya (arPipeline)](https://github.com/richteralexander/plex/wiki/Maya-%5BarPipeline%5D)
+* [Nuke (arPipeline)](https://github.com/richteralexander/plex/wiki/Nuke-%5BarPipeline%5D)
