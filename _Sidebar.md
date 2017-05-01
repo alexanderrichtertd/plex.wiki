@@ -28,14 +28,14 @@
 * [arUtil](https://github.com/richteralexander/plex/wiki/arUtil)
 * [arDesktop](https://github.com/richteralexander/plex/wiki/arDesktop)
 * SmartLoader
-* [arSave/-Load](https://github.com/richteralexander/plex/wiki/arSave)
-* [arNotificator](https://github.com/richteralexander/plex/wiki/arNotificator)
-* [arReporter](https://github.com/richteralexander/plex/wiki/arReporter)
+* arSave/-Load
+* arNotificator
+* arReporter
  
 **lib/classes**
-* users
+* [users](https://github.com/richteralexander/plex/wiki/users)
 * context
-* software
+* [software](https://github.com/richteralexander/plex/wiki/software)
 * renderer
 * notification
 * report
