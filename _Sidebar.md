@@ -27,7 +27,7 @@
 **lib/utils**
 * [arUtil](https://github.com/richteralexander/plex/wiki/arUtil)
 * [arDesktop](https://github.com/richteralexander/plex/wiki/arDesktop)
-* [SmartLoader](https://github.com/richteralexander/plex/wiki/SmartLoader)
+* SmartLoader
 * [arSave/-Load](https://github.com/richteralexander/plex/wiki/arSave)
 * [arNotificator](https://github.com/richteralexander/plex/wiki/arNotificator)
 * [arReporter](https://github.com/richteralexander/plex/wiki/arReporter)
