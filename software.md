@@ -1,0 +1,1 @@
+Set software ENV variables, holds current software variables, start software package and add software specific menus and functions.
