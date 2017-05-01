@@ -1,4 +1,4 @@
-### [Introduction](https://github.com/richteralexander/plex/wiki)  
+### [Home](https://github.com/richteralexander/plex/wiki)  
  
 ### [Quick Start](https://github.com/richteralexander/plex/wiki/Quick-Start)
 
