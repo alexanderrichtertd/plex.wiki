@@ -1,7 +1,7 @@
 You are thinking of helping us to advance this project. That is great!
 
 1. Download this project.
-2. Read the **[Code of Conduct](https://github.com/richteralexander/arProject/wiki/Code-of-Conduct)**
+2. Read the **[Code of Conduct](https://github.com/richteralexander/plex/wiki/Code-of-Conduct)**
 
 > pipeline@richteralexander.com
 
@@ -11,8 +11,8 @@ Should you have suggestions, feature ideas or implementation contact me on my em
 I am more than happy to help also in understanding specific connections inside this pipeline.
    
 Check out:
-* **[Pipeline Principles](https://github.com/richteralexander/arProject/wiki/Principles)**   
-* **[Look into Issues](https://github.com/richteralexander/arProject/issues)**
+* **[Pipeline Principles](https://github.com/richteralexander/plex/wiki/Principles)**   
+* **[Look into Issues](https://github.com/richteralexander/plex/issues)**
 
 ## product support
 Fantastic!    
