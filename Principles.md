@@ -90,7 +90,8 @@
 
 * **entertainment**
   * achievement
-  * surprise
+  * surprise (quotes)
+  * hints (of how to use)
 
 ## RIGHTS
 The rights provide different ways of changing settings in the pipeline and helping define what is important or not for the different departments.
