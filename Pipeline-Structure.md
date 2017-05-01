@@ -1,67 +1,77 @@
-## PATHS
-![script_dependencies](https://cloud.githubusercontent.com/assets/9514022/25559035/7ccf0f74-2d33-11e7-8a97-2137a2da996c.png)
-Dependencies starts from the point in the pipeline where you start it. If you start at project level the local level will be ignored and everything missing on the project level will be compensate by the master level.   
-Besides the master which needs to be complete, the other paths just need a fraction of the scripts to function properly adapting the scripts below them. 
-(standard order)
-- **master**: independent part which provides the main core
-- **project**: project dependent pipeline with specific changes and settings
-- **local**: development and test pipeline (before pushing into project or master)
+![dependencies](https://cloud.githubusercontent.com/assets/9514022/25559029/68275e50-2d33-11e7-8e1d-e0526431d035.png)
 
-> ATTENTION: User (e.g. data/user/$user/style.yml) can overwrite the project data (e.g. data/project/$project/style.yml).   
-> VARIABLE: data/pipeline.yml - user_data
+## PATHS
+The starting level defines the dependency level. Should you start at _project level_ the _local level_ will be ignored and everything missing on the _project level_ will be compensated by the _master level_.   
+Besides the _master level_ which needs to be complete, the other paths just need _pipeline/data_ to function properly. 
+
+> **Note**: You can add as many levels as you like but be aware that more levels can lower the performance of starting scripts since more levels need to be searched.
+
+- **local level**: development and test pipeline (before pushing into project or master level)
+- **project level**: project dependent pipeline with specific changes and settings
+- **master level**: independent part which provides the main core
+
+> **ATTENTION**: User data can **overwrite** project data.    
+> (e.g. data/user/$user/style.yml -> data/project/$project/style.yml).   
+> ```python
+># data/pipeline.yml
+> user_data=True
+> ```
+![script_dependencies](https://cloud.githubusercontent.com/assets/9514022/25559035/7ccf0f74-2d33-11e7-8a97-2137a2da996c.png)
 
 ## data   
-All configuration and logging data are saved here.
+saves all configuration and logging data project dependently.
+
 * **project**   
-Stores all the configuration for the project (resolution, paths etc.)
+configuration for the project (resolution, paths etc.)
 
   * **project.yml**   
-  Project settings and paths.
+  Project settings and paths
 
   * **software.yml**   
-  Software settings and paths.
+  Software settings and paths
 
   * **rules.yml**   
-  Constants and naming rules.
+  constants and naming rules
 
   * **script.yml**   
-  Script settings and paths.
+  script settings and paths
 
   * **style.yml**   
-  Basic styles.
+  script styles
 
 * **user**  
-Saves all the user data. (will be replaced with a data system like Shotgun & fTrack) [\[libUser\]](https://github.com/alexanderrichter/arProject/wiki/libUser).
+saves all the user data \[libUser\]
 
   * **user.log**   
-  Debug Loggings [\[libLog\]](https://github.com/alexanderrichter/arProject/wiki/libLog).
+  userbasd bebug loggings [\[libLog\]](https://github.com/alexanderrichter/plex/wiki/libLog)
 
   * **user.yml**   
-  User info and data.
+  user info and data
 
   * **statistics.yml**   
-  User statistics.
+  user statistics
 
 * **report**   
-Saves report images while the report is saved in Git as Issue [\[libReport\]](https://github.com/alexanderrichter/arProject/wiki/libReport).   
+saves report images while the report is saved in Git as Issue \[libReporter\]   
 
 * **pipeline.yml**   
-Setup main (layered) PATHS and settings.
+setups main (layered) PATHS and settings
 
 ## lib  
-script independent methods
+independent scripts
 
-- **lib/classes**   
-independent classes (Users, Context)
+   - **lib/classes**   
+   independent classes (users, context)
 
-- **lib/utils**   
-Software independent widgets (Save, Load ...) are saved here.  
+   - **lib/utils**   
+   software independent widgets (Save, Load ...)  
 
 ## img
-Images for buttons, icons and labels
+independent images for buttons, icons and labels
 
 ## software
-  * maya, nuke, houdini
-   
-  * **utilities**    
-  
+software dependent scripts
+
+  * maya 
+  * nuke
+  * houdini  
