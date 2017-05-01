@@ -3,7 +3,7 @@
 ### [Quick Start](https://github.com/richteralexander/plex/wiki/Quick-Start)
 
 ## Structure
-* [Folder Structure](https://github.com/richteralexander/plex/wiki/Project-Structure)
+* [Project Structure](https://github.com/richteralexander/plex/wiki/Project-Structure)
 * [Software Pipeline](https://github.com/richteralexander/plex/wiki/Software-Pipeline)
 * [Naming Convention](https://github.com/richteralexander/plex/wiki/Naming-Convention)
 
