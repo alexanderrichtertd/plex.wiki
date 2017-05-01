@@ -2,7 +2,7 @@
 
 > * a pipeline is an agreement
 > * help to focus on your TASK
-> * changes & evolves
+> * change and evolve
 > * can´t replace communication   
 > (but can minimize unnecessary ones)
 
@@ -15,7 +15,6 @@
 
 
 ## **DEVELOPMENT**
-
 * **[PEP8](https://www.python.org/dev/peps/pep-0008/)**
 
 * **performance**
@@ -24,15 +23,14 @@
   * script baked instead of configs
     * logging
   * just two config layer (project & user)
-  * one OS at a time (no multi-OS)
+  * no parallel multi OS
 
 * **reuse**
   * libraries
-  * parent
-  * ui
+  * parenting
+  * UI
 
 * **independent**
-  * size
   * project
   * relative paths
   * software (maya, nuke, houdini ...) 
@@ -46,25 +44,25 @@
 
 * **UI**
   * **Placement**    
-    UI files are always in a folder after the script (ui/script.ui)
+    UI files are in a folder after the script (ui/script.ui)
   * **Usability**    
     As much care as goes into the process should go into handling it.
   * **Style**    
-    Is consistent through all scripts and static style is defined inside the ui file.
+    Is consistent through all scripts and static style is defined inside the UI file.
   * **Parenting**    
-    _One ui to rule them all_ which adds basic functions and rules.
+    arUtil: _One ui to rule them all_ which adds basic functions and rules.
   * **simple & consistent**    
     Always same looking and handling
   * **keyboard driven**    
-    RETURN: Accept, ESC: Close
+    RETURN: Accept | ESC: Close
   * **important** must be first selected
   * **intuitive**
   * **less is more** in terms of interaction
 
-* **updates**
-  * patch day (once a week or month)
+* **code updates**
+  * patch day (once a week/month)
   * not before away time (weekends, evening holidays)
-  * transparent of what and when (patch day, logs, popups)
+  * transparent update (clear day, logs, update popups)
 
 * **versioning**
   * data - software version (Maya 2017, NukeX 10.5)
@@ -73,28 +71,29 @@
 * **understandable**
   * structure
   * readability before complexity
-  * tooltips and help
-  * default ui
+  * tooltips & help
+  * default UI & functions
 
 * **closed modular** 
   * add | change | delete without breaking
-  * can't exclude parts full functionaly
+  * can't exclude parts full functional
 
 * **specific before general**
   * project data before pipeline 
   * user data before project (overwritable)
 
 * **explicit over implicit**
-  * ```libImg.getImg() (instead getImgPath())```
+  * ```libImg.get_data() (instead get_data())```
   * ```from PySide import QtGui (instead *)```
 
-* **entertainment**
+* **extras**
   * achievement
   * surprise (quotes)
   * hints (of how to use)
+  * instant help
 
 ## RIGHTS
-The rights provide different ways of changing settings in the pipeline and helping define what is important or not for the different departments.
+Rights provide different ways of changing settings in the pipeline. They help define the importants for the different departments.
 - **admin** (super): project independent admin.
    - king of the hill (all projects)
 - **pipeline** (admin): project dependent admin + development extras
