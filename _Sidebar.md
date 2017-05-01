@@ -12,7 +12,6 @@
 ## Development
 * [Principles](https://github.com/richteralexander/plex/wiki/Principles)
 * [Structure](https://github.com/richteralexander/plex/wiki/Pipeline-Structure)
-* [Development](https://github.com/richteralexander/plex/wiki/Development)
 * [Variables](https://github.com/richteralexander/plex/wiki/Variables)
 * [Data [yml]](https://github.com/richteralexander/plex/wiki/Data-%5Byml%5D)
 
