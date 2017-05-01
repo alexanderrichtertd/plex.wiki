@@ -1,11 +1,10 @@
 ![pipelining](https://cloud.githubusercontent.com/assets/9514022/24501789/4d818878-154b-11e7-9565-9b8cc4dc62c6.png)
 
-## **BASICS**
-* a pipeline is an agreement
-* help to focus on your TASK
-* changes & evolves
-* can´t replace communication   
-(but can minimize unnecessary ones)
+> * a pipeline is an agreement
+> * help to focus on your TASK
+> * changes & evolves
+> * can´t replace communication   
+> (but can minimize unnecessary ones)
 
 
 ## **SSTP**
@@ -38,6 +37,12 @@
   * relative paths
   * software (maya, nuke, houdini ...) 
   * OS (windows, linux, mac)
+
+* **scripts**
+  * **data** - project dependent
+  * **lib** - indepentend scripts
+  * **img** - indepentend script images
+  * **software** - software dependent scripts
 
 * **UI**
   * **Placement**    
