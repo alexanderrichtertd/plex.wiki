@@ -1,14 +1,14 @@
 ### [data] 
-**pipeline.yml** - settings & paths for pipeline    
+**pipeline** - settings & paths for the pipeline    
 
 ### [data/project/$project]   
-**project.yml** - settings & paths for project   
-**software.yml** - settings & paths for software   
-**scripts.yml** -settings & paths for scripts   
+**project** - settings & paths for the project   
+**software** - settings & paths for the software   
+**scripts** -settings & paths for the scripts   
 
 ### [data/user/$user]   
-**user.yml** - informations and settings for the user   
-**project.yml** - overwrite the project settings (if available in pipeline.yml)   
+**user** - informations and settings for the user   
+**project** - means an overwrite of the project settings (if set in pipeline.yml)   
 
 
 # Guideline
@@ -23,17 +23,16 @@ lowercase: for list or ones (except: ENV)
 >   - 872
 
 
-# Commands   
-lib/libData
+# config commands   
 ## !join
-Combines yml variables with strings.
+combines yml variables with strings
 
 > path: &PROJECT D:/Dropbox/arPipeline   
 > user: !join [*PROJECT, /00_user]    
 
 
 ## !env
-Replaces first variable with ENV_VAR.   
+replaces the first variable with ENV_VAR.   
 On multiple ENV_VAR it will return all paths divided by a semicolon.
 > !env ['SOFTWARE_PATH', /scripts]   
 > "master/software/scripts;project/software/scripts"
