@@ -32,7 +32,7 @@
 * arReporter
  
 **lib/classes**
-* [users](https://github.com/richteralexander/plex/wiki/users)
+* users
 * context
 * [software](https://github.com/richteralexander/plex/wiki/software)
 * renderer
