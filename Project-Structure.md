@@ -4,21 +4,21 @@
 
 ## Structure Types
 **task based**   
-Better for specialist teams where task are strictly divided so the artist has an easy "_everything in one place_" structure. It has also less useless information because assets and shots wouldn´t appear in unrelated tasks.
+For specialist teams where tasks are strictly divided so the artist has an easy "_everything in one place_" structure.   
+Shows just assets and shots related to the task.
 
 **shot & asset based**   
-Easier to switch if the artist is working on more tasks on one shot or asset. Better for generalists & smaller projects while everything is shot and asset based.
+Easier to switch if the artist is working on more tasks at once. Generalistic approach for smaller projects.
 
 ## Directory
 * **00_pipeline** - custom settings, plugins & scripts for the show
-
 * **05_user** - private space to save junk and test
   * arichter
 
-* **10_pre**
+* **10_preproduction**
   * reference
   * rnd
-  * script
+  * screenplay
   * concept
   * storyboard
   * animatic
@@ -34,11 +34,11 @@ Easier to switch if the artist is working on more tasks on one shot or asset. Be
      * GEO, RIG, SHD(, TEX)
 
 * **40_shots** (s010, s020 ...)
-  * s010_shotName
+  * s010
     * ANIM, FX, LGT, COMP
 
 * **45_render**
-  * s010_shotName
+  * s010
      * ANIM (playblasts), FX (tech render), LGT, COMP
 
 * **50_edit**
@@ -49,28 +49,28 @@ Easier to switch if the artist is working on more tasks on one shot or asset. Be
   * mov - edited & graded movie files. RENDER for the whole film
   * final - every format of the final product
 
-* (60_production
+* 60_planning
   * festival
   * meetings
   * presentation
   * promotion
   * makingOf  
 
-_Can also be replaced with GoogleDocs, fTrack, Shotgun etc._)
 
 ## Status
 ### WORK	
-Folder which holds all the work of the artist.  	
+Work in progress files.  	
 > name_TASK_version_author.format   
 > mother_RIG_v001_ar.mb      
 >
-> shotNr_shotName_AOVs_version_author.####.format   
-> s010_firstShot_diffuse_v001_ar.1001.exr
+> shotNr_AOVs_version_author.####.format   
+> s010_diffuse_v001_ar.1001.exr
  	 	 
 ### PUBLISH	
-Files which set out to use for others. Often this files refer to other files (shoot). They need always to have the same name so the reference will work after an update.	
+Files which are used by others. Often these files refer to other files (RIG -> GEO).   
+Will be overwritten since they are referenced.	
 > name_TASK.format   
 > mother_RIG.mb   
 >
-> shotNr_shotName_AOVs.####.format   
-> s010_firstShot_diffuse.1001.exr
+> shotNr_AOVs.####.format   
+> s010_diffuse.1001.exr
