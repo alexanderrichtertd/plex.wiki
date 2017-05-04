@@ -1,0 +1,1 @@
+[FMX 2017 talk - Open Source Pipeline](http://richteralexander.com/src/fmx2017_plex.pdf)
