@@ -1,5 +1,6 @@
 > ### In Development   
-> A lot of features are still in production. Check out the documentary and help us to improve. **[How to Contribute](https://github.com/richteralexander/plex/wiki/How-to-Contribute)**   
+> A lot of features are still in production. Check out the documentary and help us to improve. **[How to Contribute](https://github.com/richteralexander/plex/wiki/How-to-Contribute)**  
+> [FMX 2017 talk - Open Source Pipeline](http://richteralexander.com/src/fmx2017_plex.pdf)
 
 ![plex](https://cloud.githubusercontent.com/assets/9514022/25578231/d5be91f6-2e6c-11e7-9a4b-2de3772e0fc0.png)
 
