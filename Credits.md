@@ -3,11 +3,11 @@
 
 ### THANKS   
 For the ideas and suggestions.
-- Martin Minsel [WETA]
-- [Carl Schröter](http://l-rac.de) [Framestore]   
-- [Vincent Ullmann](http://www.vincentullmann.com) [MPC]
-- Martin Lapp [ILM]
-- Johannes Franz [Iloura]
+- Martin Minsel
+- [Carl Schröter](http://l-rac.de)
+- [Vincent Ullmann](http://www.vincentullmann.com)
+- Martin Lapp
+- Johannes Franz
 
 Based on a project at [Animationsinstitut](http://animationsinstitut.de) of the Filmakademie Baden-Wuerttemberg.
 
