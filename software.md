@@ -6,7 +6,7 @@ soft = Software('nuke').start_software()
 
 #************************
 # FUNCTIONS
-def start_software()
+def start()
 
 @staticmethod
 def add_menu(menu_node, new_command)
