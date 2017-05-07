@@ -40,10 +40,11 @@
 * report
 
 ***
-  
+
 **[Code of Conduct](https://github.com/richteralexander/plex/wiki/Code-of-Conduct)**   
 **[How to Contribute](https://github.com/richteralexander/plex/wiki/How-to-Contribute)**      
 **[Publication](https://github.com/richteralexander/plex/wiki/publication)**   
+**[PatchDay](https://github.com/richteralexander/plex/wiki/PatchDay)**    
 
 ***
 
