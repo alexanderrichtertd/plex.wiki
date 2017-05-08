@@ -53,7 +53,7 @@
 ***
 
 **[Publications](https://github.com/richteralexander/plex/wiki/Publications)**   
-**[Releases](https://github.com/richteralexander/plex/wiki/Releases)**    
+**[Releases](https://github.com/richteralexander/plex/releases)**    
 
 ***
 ## arPipeline (history)
