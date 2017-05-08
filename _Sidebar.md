@@ -52,7 +52,7 @@
 
 ***
 
-**[Publication](https://github.com/richteralexander/plex/wiki/publication)**   
+**[Publications](https://github.com/richteralexander/plex/wiki/Publications)**   
 **[Releases](https://github.com/richteralexander/plex/wiki/Releases)**    
 
 ***
