@@ -43,8 +43,7 @@
 
 **[Code of Conduct](https://github.com/richteralexander/plex/wiki/Code-of-Conduct)**   
 **[How to Contribute](https://github.com/richteralexander/plex/wiki/How-to-Contribute)**      
-**[Publication](https://github.com/richteralexander/plex/wiki/publication)**   
-**[PatchDay](https://github.com/richteralexander/plex/wiki/PatchDay)**    
+**[Publication](https://github.com/richteralexander/plex/wiki/publication)**
 
 ***
 
@@ -54,6 +53,9 @@
 
 ***
 
+**[Release Notes](https://github.com/richteralexander/plex/wiki/Release-Notes)**    
+
+***
 ## arPipeline (history)
 * [Maya (arPipeline)](https://github.com/richteralexander/plex/wiki/Maya-%5BarPipeline%5D)
 * [Nuke (arPipeline)](https://github.com/richteralexander/plex/wiki/Nuke-%5BarPipeline%5D)
