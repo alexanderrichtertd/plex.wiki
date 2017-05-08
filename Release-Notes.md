@@ -1,15 +1,24 @@
 Every **Sunday is patch day** where I add new features and fix old ones.
 
-### 0.0.2. 
+ 
+
+
+## 0.0.2.
+
+status | script     | comment
+----   | -----------| -------------
+bug    | arDesktop  | fixed subprocess freeze 
+add    | software   | Singleton, added properties, changed and exported start options
+add    | users      | Singleton   
+
 [07.May.2017]
-- BUG: arDesktop - fixed subprocess freeze   
-- software.py - Singleton, added properties, changed and exported start options
-- users.py - Singleton    
 
+## 0.0.1.  - first release  
 
-### 0.0.1.  - first release  
-[03.May.2017] 
-- main scripts   
-- Windows   
-- win_desktop - To open the pipeline from a desktop application   
-- win_nuke - Open nuke with menus and settings    
+status | script      | comment
+----   | ----------- | -------------
+add    | Windows     | main scripts
+add    | win_desktop | To open the pipeline from a desktop application 
+add    | win_nuke    | Open nuke with menus and settings
+
+[03.May.2017]
