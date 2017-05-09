@@ -6,8 +6,6 @@ For the ideas and suggestions.
 - Martin Minsel
 - [Carl Schröter](http://l-rac.de)
 - [Vincent Ullmann](http://www.vincentullmann.com)
-- Martin Lapp
-- Johannes Franz
 
 Based on a project at [Animationsinstitut](http://animationsinstitut.de) of the Filmakademie Baden-Wuerttemberg.
 
