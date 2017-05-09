@@ -22,3 +22,4 @@ For visualization, I use projects I worked on with great people.
 ### Organise (Open Source)
 - **[GitHub: Open Source Guide](https://opensource.guide)**
 - **[GDC: Making Night in the Woods Better with Open Source](https://www.youtube.com/watch?v=Qsiu-zzDYww)**
+- **[Semantic Versioning](http://semver.org)**
