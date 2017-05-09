@@ -22,6 +22,7 @@ The main idea is to have an overall system which lays the **foundation for the m
 - [x] **OS**: Windows (| Linux | Max)
 - [x] **Software**: Nuke 10.5+ | Maya 2017+ (| Houdini 16+)
 - [x] **Renderer**: Arnold5+ (| RenderMan21+ | Mantra | V-Ray3+)
+- [x] Python 2.7/(3.4) | PySide (2)
 
 ## Project Features
 - [x] vfx, animation & game production management system
