@@ -32,6 +32,7 @@
 * arReporter
  
 **lib/classes**
+* [tank](https://github.com/richteralexander/plex/wiki/tank)
 * users
 * context
 * [software](https://github.com/richteralexander/plex/wiki/software)
