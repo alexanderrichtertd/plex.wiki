@@ -1,19 +1,22 @@
+> **Singleton**: Just one object of this class will be created.   
+
 Set software ENV variables, holds current software variables, start software package and add software specific menus and functions.
 
 ```python
 from software import Software
-soft = Software('nuke').start_software()
+soft = Software.setup('nuke')
+soft.start()
 
 #************************
 # FUNCTIONS
-def start()
+def setup(STRING software)
+def add_env()
 
-@staticmethod
+#************************
+def start(STRING open_file)
+
 def add_menu(menu_node, new_command)
-       
-@staticmethod
+    
 def print_header(menu_data)
-
-@staticmethod
 def print_checked_header(text, content, func)
 ```
