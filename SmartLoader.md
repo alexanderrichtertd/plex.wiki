@@ -10,6 +10,7 @@
 - prewritten and selected last selection
 - auto-suggest while writing
 
+![smart_loader](https://cloud.githubusercontent.com/assets/9514022/26299585/9620b7a2-3edb-11e7-9152-dd3d1a3bd1c1.png)
 
 
 ## Shortcuts
