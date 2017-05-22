@@ -18,8 +18,9 @@ keys          | comment
 2x SHIFT      | open SmartLoader     
 RETURN        | accept current selection
 CTRL + RETURN | accept default selection
-F5            | restart
-
+ESC           | close
+<- & ->       | select different areas (scripts, shots, assets)
+up & down     | select different options (software: maya, nuke)
 
 ## Preferences (project or user)
 ### options & order
