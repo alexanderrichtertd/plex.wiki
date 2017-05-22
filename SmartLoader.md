@@ -3,6 +3,15 @@
 - intuitive
 - keyboard-driven
 
+
+## Start
+- 2x SHIFT
+- appear on mouse position
+- prewritten and selected last selection
+- auto-suggest while writing
+
+
+
 ## Shortcuts
 keys          | comment
 ----          | -----
@@ -12,7 +21,7 @@ CTRL + RETURN | accept default selection
 F5            | restart
 
 
-## Preferences
+## Preferences (project or user)
 ### options & order
 - [x] shots
 - [x] assets
