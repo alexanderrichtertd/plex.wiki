@@ -39,7 +39,7 @@ up & down     | select different options (software: maya, nuke)
 - [x] appear on mouse position   
   else in mid screen
 - [x] caching (faster)   
-  shots and assets are cached during into a yml file and are refreshed for next use
+  shots and assets are cached after start (thread) into a yml file and are refreshed for next use
   - [x] global    
   for everyone in the network (every uses the same file)
   - [ ] local   
