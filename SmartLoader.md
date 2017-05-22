@@ -18,17 +18,31 @@ F5            | restart
 - [x] assets
 - [x] scripts
 - [x] software   
-options count: [5] 
+  show options: [5] 
 
 ### others
-- [x] preview   
+- [x] preview (slower)      
   thumbnail of the shots or assets
-- [x] comment
+- [x] comment (slower)    
   comment/description of shots, assets and scripts
-- [x] appear on mouse position
+- [x] appear on mouse position   
   else in mid screen
-- [x] caching
+- [x] caching (faster)   
   shots and assets are cached during into a yml file and are refreshed for next use
   - [x] global
   - [ ] local
-  
+- [x] include/exclude by name    
+[empty - none, * - all, *a* - starting/ending with]
+
+## Smart
+- Where?   
+  OS or Software
+- When?   
+  Project state & current time      
+  End of project -> rendering/compositing. Evening -> Publish
+- Who?   
+  Preference & history    
+  Last use as preselection
+- What?   
+  Work position     
+  Animation -> shots in Maya
