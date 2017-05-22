@@ -39,8 +39,10 @@ up & down     | select different options (software: maya, nuke)
   else in mid screen
 - [x] caching (faster)   
   shots and assets are cached during into a yml file and are refreshed for next use
-  - [x] global
-  - [ ] local
+  - [x] global    
+  for everyone in the network (every uses the same file)
+  - [ ] local   
+  for yourself locally
 - [x] include/exclude by name    
 [empty - none, * - all, *a* - starting/ending with]
 
