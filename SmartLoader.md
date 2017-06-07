@@ -10,8 +10,7 @@
 - prewritten and selected last selection
 - auto-suggest while writing
 
-![smart_loader](https://cloud.githubusercontent.com/assets/9514022/26299585/9620b7a2-3edb-11e7-9152-dd3d1a3bd1c1.png)
-
+![smart_loader](https://user-images.githubusercontent.com/9514022/26883754-58d6206a-4b9e-11e7-9cd1-07c929543ccb.png)
 
 ## Shortcuts
 keys          | comment
