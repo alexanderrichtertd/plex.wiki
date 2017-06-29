@@ -40,6 +40,16 @@
 * notification
 * report
 
+## Software
+**Maya**
+* [userSetup](https://github.com/richteralexander/plex/wiki/userSetup)
+
+**Nuke**
+* [init & menu](https://github.com/richteralexander/plex/wiki/init)
+* [arWrite](https://github.com/richteralexander/plex/wiki/arWrite)
+* [arLetterbox](https://github.com/richteralexander/plex/wiki/arLetterbox)
+* [arAlphaPlate](https://github.com/richteralexander/plex/wiki/arAlphaPlate)
+
 ***
 
 **[Code of Conduct](https://github.com/richteralexander/plex/wiki/Code-of-Conduct)**   
