@@ -1,0 +1,6 @@
+> **PATH**: plex/software/nuke/init.py and menu.py
+
+**init.py** is started before the Nuke start and sets up the software: settings, ...   
+**menu.py** is started after the Nuke start and sets up: menu, toolbar, ...
+
+> **BATCH**: Batch render settings MUST be in the init.py since menu.py will not be executed in batch mode.
