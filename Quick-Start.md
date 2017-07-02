@@ -1,4 +1,4 @@
-## 1. dependencies
+## 1. download
 - [Python 2.7](https://www.python.org/downloads/)
 - [Yaml](https://pypi.python.org/pypi/PyYAML)
 - [PySide](https://pypi.python.org/pypi/PySide)
@@ -12,21 +12,23 @@
 
 
 ## 3. master pipeline
-1. set pipeline PATHs: _$pipeline/data/pipeline.yml_  
-2. set project data: _$pipeline/data/project/default/..._ 
- - project.yml
- - software.yml  
+1. set pipeline PATHs: _plex/data/pipeline.yml_  
+2. set project data: _plex/data/project/default/..._ 
+ - project.yml (name, path, resolution, ...)
+ - software.yml (version, path, ...)  
 
 
 ## 4. start software
-1. create shortcuts: $pipeline/data/exe    
+1. create shortcuts: _plex/data/exe/maya.bat_    
 2. execute software (Maya | Nuke | Houdini | arDesktop)
 > Tip: Add arDesktop to your OS startup
 
 ***
 
 ## 5. project pipeline [advanced]
-1. copy **$pipeline/data** to **$project/pipeline/data** path    
-2. set $project/pipeline PATHs: _$pipeline/data/pipeline.yml_   
-3. set $project path: _$pipeline/data/project/default/project.yml_    
-4. To overwrite scripts in the project: create the folder and file at the same path location
+1. copy **plex/data** to **$project/pipeline/data** path    
+2. set $project/pipeline PATHs: _plex/data/pipeline.yml_   
+3. set $project path: _plex/data/project/default/project.yml_    
+4. To overwrite scripts in the project: create the folder and file at the same path location.
+- plex/software/maya/menu.py
+- project/pipeline/software/maya/menu.py
