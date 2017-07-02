@@ -16,8 +16,8 @@
 * [init & menu](https://github.com/richteralexander/plex/wiki/init)
 * [gizmos](https://github.com/richteralexander/plex/wiki/gizmos)
 * [arWrite](https://github.com/richteralexander/plex/wiki/arWrite)
-* [arLetterbox](https://github.com/richteralexander/plex/wiki/arLetterbox)
-* [arAlphaPlate](https://github.com/richteralexander/plex/wiki/arAlphaPlate)
+* arLetterbox
+* arAlphaPlate
 
 ***
 
