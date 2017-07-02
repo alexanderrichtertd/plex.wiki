@@ -1,0 +1,3 @@
+> **PATH**: plex/software/maya/userSetup.py
+
+UserSetup is started after the Maya start and sets up the software: adds Menu, Shelfs, ...
