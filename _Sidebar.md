@@ -24,7 +24,7 @@
 ## Tutorial
 * setup project
 * layer pipeline
-* add extern plugins
+* [add plugins](https://github.com/richteralexander/plex/wiki/addPlugins)
 
 ***
 
