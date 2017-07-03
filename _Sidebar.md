@@ -48,7 +48,6 @@
 * [SmartLoader](https://github.com/richteralexander/plex/wiki/SmartLoader)
 * arSave/-Load
 * arNotificator
-* arReporter
  
 **lib/classes**
 * [tank](https://github.com/richteralexander/plex/wiki/tank)
@@ -57,7 +56,6 @@
 * [software](https://github.com/richteralexander/plex/wiki/software)
 * renderer
 * notification
-* report
 
 ***
 
