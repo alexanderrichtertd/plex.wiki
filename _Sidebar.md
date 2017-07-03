@@ -21,6 +21,13 @@
 
 ***
 
+## Tutorial
+* setup project
+* layer pipeline
+* add extern plugins
+
+***
+
 ## Development
 * [Principles](https://github.com/richteralexander/plex/wiki/Principles)
 * [Structure](https://github.com/richteralexander/plex/wiki/Pipeline-Structure)
