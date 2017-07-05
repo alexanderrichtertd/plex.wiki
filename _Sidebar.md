@@ -23,7 +23,7 @@
 
 ## Tutorial
 * setup project
-* layer pipeline
+* [layered pipeline](https://github.com/richteralexander/plex/wiki/layered-pipeline)
 * [add plugins](https://github.com/richteralexander/plex/wiki/add-plugins)
 
 ***
