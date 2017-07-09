@@ -19,10 +19,9 @@ The main idea is to have an overall system which lays the **foundation for the m
 ![structure](https://cloud.githubusercontent.com/assets/9514022/25559030/6c4396a2-2d33-11e7-90a2-add01a986613.png)
 
 ## Environment [in development]
-- [x] **OS**: Windows (| Linux | Max)
+- [x] **OS**: Windows (| Linux | Mac)
 - [x] **Software**: Nuke 9+ | Maya 2015+ | Houdini 15+
-- [x] **Renderer**: Arnold (| RenderMan | Mantra | V-Ray)
-- [x] Python 2.7 | PySide (| Python 3.4+ | PySide2)
+- [x] **Renderer**: Arnold | RenderMan | Mantra | V-Ray
 
 ## Project Features
 - [x] vfx, animation & game production management system
@@ -58,9 +57,6 @@ The main idea is to have an overall system which lays the **foundation for the m
 - [x] **Feedback & Debug** (+ advanced logging) 
  - inform user about processes
  - debug like a king \*bow\*
-- [x] **Report & Support**
- - automatic error report on crash
- - support request with repository link (github)
 - [x] **Parent Scripts**
  - header (script info, user, report & help)
  - footer (accept, comment, color code)
@@ -82,7 +78,7 @@ Plex is available under the **MIT License**. You can use it for commercial or no
 
 ## **"Make it better"-Promise** 
 Everyone should have a great time working on their project and focusing on creativity.    
-Or helping me to make this one a fine piece of software.   
+Or help me to make this one a fine piece of software.   
 I offer an introduction or support to make additions to the software.  
 - **[contributor](https://github.com/richteralexander/plex/wiki/How-to-Contribute)**: 2h personal or skype
 - **good friend** (+ beer): 4h personal or skype
