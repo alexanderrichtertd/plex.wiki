@@ -77,7 +77,7 @@ _s010_beauty_v001_ar.0001.exr_
 
 ## TEXTURES
 > textures are linear (LIN).  
-> blueCar_DIFF_v001_ar.tif
+> blueCar_DIF_v001_ar.tif
 
 
 **8-bit tiff** 
@@ -96,11 +96,11 @@ spec2  | specular color 2
 spec2R | specular roughness2
 | 
 bmp    | bump map
-nrm    | normal map  
+norm   | normal map  
 | 
-tra   | transparency
-ems   | emission
-msk   | mask
+trans | transparency
+emis  | emission
+mask  | mask
 
 
 **16-bit exr**
