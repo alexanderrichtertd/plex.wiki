@@ -84,9 +84,9 @@ _s010_beauty_v001_ar.0001.exr_
   
 short | long
 ------------ | -------------
-diff   | diffuse
-diffR  | diffuse roughness
-|
+dif   | diffuse
+difR  | diffuse roughness   
+| 
 sss    | subsurface scattering color
 sssW   | subsurface scattering weight 
 | 
@@ -94,13 +94,13 @@ spec   | specular color (_mostly metal_)
 specR  | specular roughness
 spec2  | specular color 2
 spec2R | specular roughness2
-|  
-bump   | bump map
-norm   | normal map  
-|
-trans  | transparency
-emis   | emission
-mask   | mask
+| 
+bmp    | bump map
+nrm    | normal map  
+| 
+tra   | transparency
+ems   | emission
+msk   | mask
 
 
 **16-bit exr**
