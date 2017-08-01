@@ -1,5 +1,5 @@
 > **PATH**: plex/software/$software/plugins   
-> **DATA**: plex/data/project/default/software.yml
+> **ENV**: plex/data/project/default/software.yml
 
 ***
 
