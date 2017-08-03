@@ -1,4 +1,4 @@
-## 1. download
+## 1. dependencies (download)
 - [Python 2.7](https://www.python.org/downloads/)
 - [Yaml](https://pypi.python.org/pypi/PyYAML)
 - [PySide](https://pypi.python.org/pypi/PySide)
