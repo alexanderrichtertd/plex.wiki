@@ -2,6 +2,13 @@
  
 ### [Quick Start](https://github.com/richteralexander/plex/wiki/Quick-Start)
 
+## Tutorial
+* [add plugins/shelf/gizmos](https://github.com/richteralexander/plex/wiki/add-plugins)
+* [layered pipeline](https://github.com/richteralexander/plex/wiki/layered-pipeline)
+* pipeline development (for TDs)
+
+***
+
 ## Structure
 * [Project Structure](https://github.com/richteralexander/plex/wiki/Project-Structure)
 * [Software Pipeline](https://github.com/richteralexander/plex/wiki/Software-Pipeline)
@@ -18,13 +25,6 @@
 * [arWrite](https://github.com/richteralexander/plex/wiki/arWrite)
 * arLetterbox
 * arAlphaPlate
-
-***
-
-## Tutorial
-* setup project
-* [layered pipeline](https://github.com/richteralexander/plex/wiki/layered-pipeline)
-* [add plugins](https://github.com/richteralexander/plex/wiki/add-plugins)
 
 ***
 
