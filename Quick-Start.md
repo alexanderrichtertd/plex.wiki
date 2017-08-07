@@ -7,25 +7,25 @@
 
 
 ## 2. setup
-1. **Download** plex to your (master) pipeline path
-- Download ZIP or `git clone https://github.com/richteralexander/plex.git plex` (using _git bash_)
-2. **Download** and **copy** [project](https://github.com/richteralexander/arProject) to your project path
+1. **Download** [Plex](https://github.com/richteralexander/plex) to your pipeline path
+- Download ZIP    
+or 
+- `git clone https://github.com/richteralexander/plex.git plex` (using _git bash console_)
+2. **Download** and **copy** the [project](https://github.com/richteralexander/arProject) structure to your project path
 
-
-## 3. master pipeline
-Set your configuration:    
+3. **Set** your configuration:    
  - _plex/data/project/default/project.yml_ (name, path, resolution, ...)
  - _plex/data/project/default/software.yml_ (software version ...)  
 
 
-## 4. start software
+## 3. start software
 1. create shortcuts: _plex/exe/maya.bat_    
 2. execute software (Maya | Nuke | Houdini | arDesktop)
 > Tip: Add arDesktop to your OS startup
 
 ***
 
-## 5. project pipeline [advanced]
+## 4. project pipeline [advanced]
 1. copy **plex/data** to **$project/pipeline/data** path    
 2. set $project/pipeline PATHs: _plex/data/pipeline.yml_   
 3. set $project path: _plex/data/project/default/project.yml_    
