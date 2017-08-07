@@ -5,7 +5,7 @@
 ## Tutorial
 * [add plugins/shelf/gizmos](https://github.com/richteralexander/plex/wiki/add-plugins)
 * [layered pipeline](https://github.com/richteralexander/plex/wiki/layered-pipeline)
-* pipeline development (for TDs)
+* development (for TDs)
 
 ***
 
