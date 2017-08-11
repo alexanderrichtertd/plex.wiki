@@ -22,7 +22,7 @@ or
 
 ## 3. start software
 execute software: plex/exe (Maya | Nuke | Houdini | arDesktop)
-> Tip: Add arDesktop to your OS startup
+> Tip: Add arDesktop to your OS startup    
 > create shortcuts: _plex/exe/maya.bat_
 
 ***
