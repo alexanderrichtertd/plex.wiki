@@ -21,16 +21,16 @@ or
 
 
 ## 3. start software
-1. create shortcuts: _plex/exe/maya.bat_    
-2. execute software (Maya | Nuke | Houdini | arDesktop)
+execute software: plex/exe (Maya | Nuke | Houdini | arDesktop)
 > Tip: Add arDesktop to your OS startup
+> create shortcuts: _plex/exe/maya.bat_
 
 ***
 
 ## 4. project pipeline [advanced]
 1. copy **plex/data** to **$project/pipeline/data** path    
-2. set $project/pipeline PATHs: _plex/data/pipeline.yml_   
-3. set $project path: _plex/data/project/default/project.yml_    
-4. To overwrite scripts in the project: create the folder and file at the same path location.
+2. set $project/pipeline & plex PATHs: _plex/data/pipeline.yml_   
+3. set $project path: _$project/pipeline/data/project/default/project.yml_    
+4. To overwrite scripts in the project pipeline: create the folder and file at the same path location.
 - plex/software/maya/menu.py
 - project/pipeline/software/maya/menu.py
