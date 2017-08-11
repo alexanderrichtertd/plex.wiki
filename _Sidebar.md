@@ -3,7 +3,7 @@
 ### [Quick Start](https://github.com/richteralexander/plex/wiki/Quick-Start)
 
 ## Tutorial
-* [add plugins/scripts/shelves/gizmos](https://github.com/richteralexander/plex/wiki/add-plugins)
+* [add plugin/script/shelvf/gizmo](https://github.com/richteralexander/plex/wiki/add-plugins)
 * [layered pipeline](https://github.com/richteralexander/plex/wiki/layered-pipeline)
 * development (for TDs)
 
