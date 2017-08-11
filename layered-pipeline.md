@@ -1,13 +1,25 @@
-## Data Layering
+## Data Overwrite
 
 How to create a new project and just overwrite the data/configuration files?
 
 1. Copy _data_ folder from your main pipeline to your project.
-> PATH: plex/data -> $project/pipeline/data
+> PATH: _plex/data_ copy to _$project/pipeline/data_
 
 2. change the _data files_ to match your project (resolution, paths, ...)    
-**CHANGE**: pipeline.yml so the main pipeline is below the current.   
-You can use $this command for the current path.
+Add the project path to _pipeline.yml_ so the main pipeline is below the current.   
+> You can use _$this_ command for the current path.
+
+```yaml
+# plex/data/pipeline.yml
+
+PATH:
+    # 1.local (dev & debug)
+    - C:\sandbox
+    # 2.project (production)
+    - $this
+    # 3.pipeline (master)
+    - D:\plex
+```
 
 3. start your software from the project.
 > PATH: $project/pipeline/exe
