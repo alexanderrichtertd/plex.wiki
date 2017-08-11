@@ -1,3 +1,5 @@
+[![plex_quickstart_vimeo](https://user-images.githubusercontent.com/9514022/29214667-85a7d60a-7ea8-11e7-977b-07ab7a174353.PNG)](https://vimeo.com/229272322)
+
 ## 1. dependencies (download)
 - [Python 2.7](https://www.python.org/downloads/)
 - [Yaml](https://pypi.python.org/pypi/PyYAML)
