@@ -1,4 +1,4 @@
-[![plex_addplugin](https://user-images.githubusercontent.com/9514022/29251489-e42f294a-8055-11e7-8cfc-e108a03e5bb2.PNG)](https://vimeo.com/229461350)
+[![plex_02](https://user-images.githubusercontent.com/9514022/29426819-26fc33f0-8388-11e7-97b9-305a0e9f3a87.PNG)](http://youtu.be/QluO92LbPQ0?a)
 
 > **PATH**: plex/software/$software/plugins   
 > **ENV**: plex/data/project/default/software.yml
