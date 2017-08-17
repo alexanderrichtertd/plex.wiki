@@ -42,6 +42,7 @@ The main idea is to have an overall system which lays the **foundation for the m
 - [x] **Basic scripts**
  - save (+ publish) | load | create | render
  - get, set and handle data | img | scripts
+ - arUtils (user, report, help, accept, comment, color code)
 - [x] **Workflows and Charts**
  - naming conventions
  - software pipeline
@@ -55,8 +56,6 @@ The main idea is to have an overall system which lays the **foundation for the m
 - [x] **Feedback & Debug** (+ advanced logging) 
  - inform user about processes
  - debug like a king \*bow\*
-- [x] **Parent Scripts**
- - arUtils (script info, user, report & help, accept, comment, color code)
 
 
 ## **Projects [realized with]**
