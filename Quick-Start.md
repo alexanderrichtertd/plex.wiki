@@ -1,4 +1,4 @@
-[![plex_quickstart_vimeo](https://user-images.githubusercontent.com/9514022/29214667-85a7d60a-7ea8-11e7-977b-07ab7a174353.PNG)](https://vimeo.com/229272322)
+[![plex_01](https://user-images.githubusercontent.com/9514022/29426818-26f9b45e-8388-11e7-9323-a2b5b7746f13.PNG)](https://youtu.be/EtATYVFpBoE)
 
 ## 1. dependencies (download)
 - [Python 2.7](https://www.python.org/downloads/)
