@@ -3,9 +3,9 @@
 ### [Quick Start](https://github.com/richteralexander/plex/wiki/Quick-Start)
 
 ## Tutorial
+* [new project](https://github.com/richteralexander/plex/wiki/new-project)
 * [add plugins](https://github.com/richteralexander/plex/wiki/add-plugins)
-* [layered pipeline](https://github.com/richteralexander/plex/wiki/layered-pipeline)
-* development (for TDs)
+* script development
 
 ***
 
