@@ -19,7 +19,7 @@ The main idea is to have an overall system which lays the **foundation for the m
 
 ## Environment [in development]
 - [x] **OS**: Windows (| Linux | Mac)
-- [x] **Software**: Nuke 9+ | Maya 2015+ | Houdini 15+
+- [x] **Software**: Nuke 9+ | Maya 2015+ | Houdini 15+ | 3ds Max 2015+
 - [x] **Renderer**: Arnold | RenderMan | Mantra | V-Ray
 
 ## Project Features
@@ -41,7 +41,6 @@ The main idea is to have an overall system which lays the **foundation for the m
  - personal (user)
 - [x] **Basic scripts**
  - save (+ publish) | load | create | render
- - import | export
  - get, set and handle data | img | scripts
 - [x] **Workflows and Charts**
  - naming conventions
@@ -57,10 +56,7 @@ The main idea is to have an overall system which lays the **foundation for the m
  - inform user about processes
  - debug like a king \*bow\*
 - [x] **Parent Scripts**
- - header (script info, user, report & help)
- - footer (accept, comment, color code)
- - menu (navigation)
- - info (shot, asset)
+ - arUtils (script info, user, report & help, accept, comment, color code)
 
 
 ## **Projects [realized with]**
