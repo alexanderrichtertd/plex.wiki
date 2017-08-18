@@ -14,7 +14,7 @@ The basic idea is to handle the file and folder structure work, setups basic rul
 
 The main idea is to have an overall system which lays the **foundation for the modular scripts** that are plugged into the pipeline and add to its functionality and overall awesomeness.    
 
-![structure](https://cloud.githubusercontent.com/assets/9514022/25559030/6c4396a2-2d33-11e7-90a2-add01a986613.png)
+[![plex_00_introduction](https://user-images.githubusercontent.com/9514022/29458175-179be8ba-841e-11e7-8be7-a83b0a37b28e.PNG)](https://youtu.be/gqRailvSmtw)
 
 ## Environment [in development]
 - [x] **OS**: Windows (| Linux | Mac)
@@ -54,8 +54,9 @@ The main idea is to have an overall system which lays the **foundation for the m
  - additional libraries
 - [x] **Feedback & Debug** (+ advanced logging) 
  - inform user about processes
- - debug like a king \*bow\*
+ - debug like a king \*bow\*   
 
+![structure](https://cloud.githubusercontent.com/assets/9514022/25559030/6c4396a2-2d33-11e7-90a2-add01a986613.png)
 
 ## **Projects [realized with]**
 - [Breaking Point](https://vimeo.com/178452618) \[VFX short film 2016\]   
