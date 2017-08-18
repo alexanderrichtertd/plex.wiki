@@ -3,6 +3,7 @@
 
 ### THANKS   
 For the ideas and suggestions.
+- Marcus Ottosson
 - Martin Minsel
 - [Carl Schröter](http://l-rac.de)
 - [Vincent Ullmann](http://www.vincentullmann.com)
