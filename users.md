@@ -1,5 +1,5 @@
 ```python
- def setup(user_id=os.getenv('username'))
+def setup(user_id=os.getenv('username'))
 
 def create(user_id=os.getenv('username'), name=os.getenv('username'), settings = {}, rights = 'artist'):
     self._id       = user_id         # arichter
