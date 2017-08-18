@@ -1,13 +1,8 @@
 ```python
 def setup(user_id=os.getenv('username'))
 
-def create(user_id=os.getenv('username'), name=os.getenv('username'), settings = {}, rights = 'artist'):
-    self._id       = user_id         # arichter
-    self._initial  = self.id[0:2]    #  ar
-    self._name     = name            # Alexander Richter
-
-    self._settings = settings        # {'arLoad': []}
-    self._rights   = rights          # admin, artist
+def create(user_id=os.getenv('username'), name=os.getenv('username'), 
+           settings = {}, rights = 'artist')
 
 def __call__(self)
 
