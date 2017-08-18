@@ -24,6 +24,12 @@
 * [gizmos](https://github.com/richteralexander/plex/wiki/gizmos)
 * [arWrite](https://github.com/richteralexander/plex/wiki/arWrite)
 
+**Houdini**
+* init & menu
+
+**3ds Max**
+* startup
+
 ***
 
 ## Development
