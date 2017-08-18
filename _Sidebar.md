@@ -47,19 +47,17 @@
 * libSnapshot
 
 **lib/utils**
-* [arUtil](https://github.com/richteralexander/plex/wiki/arUtil)
 * [arDesktop](https://github.com/richteralexander/plex/wiki/arDesktop)
-* [SmartLoader](https://github.com/richteralexander/plex/wiki/SmartLoader)
 * arSave/-Load
-* arNotificator
+* [arUtil](https://github.com/richteralexander/plex/wiki/arUtil)
+* [SmartLoader](https://github.com/richteralexander/plex/wiki/SmartLoader)
+
  
 **lib/classes**
 * [tank](https://github.com/richteralexander/plex/wiki/tank)
-* users
-* context
+* [users](https://github.com/richteralexander/plex/wiki/users)
 * [software](https://github.com/richteralexander/plex/wiki/software)
-* renderer
-* notification
+* context
 
 ***
 
