@@ -5,6 +5,8 @@
 [Plex Pipeline - 02 - Add Plugin](https://youtu.be/QluO92LbPQ0)   
 [Plex Pipeline - 03 - New Project](https://youtu.be/pLII1f0oJLw)   
 
+[Plex Pipeline - 10 - Development Introduction](https://youtu.be/7S6PjIr6PBE)  
+
 
 ## FMX 2017 - Talk
 [Video: Open Source Pipeline Talk](https://www.youtube.com/watch?v=_JC0AMYX_Bw)   
