@@ -3,9 +3,10 @@
 ### [Quick Start](https://github.com/richteralexander/plex/wiki/Quick-Start)
 
 ## Tutorial
-* [new project](https://github.com/richteralexander/plex/wiki/new-project)
 * [add plugins](https://github.com/richteralexander/plex/wiki/add-plugins)
-* script development
+* [new project](https://github.com/richteralexander/plex/wiki/new-project)
+* [development](https://github.com/richteralexander/plex/wiki/development)
+
 
 ***
 
