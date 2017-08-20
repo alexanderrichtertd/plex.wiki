@@ -51,14 +51,14 @@ saves all the user data \[libUser\]
   * **statistics.yml**   
   user statistics
 
-* **report**   
-saves report images while the report is saved in Git as Issue \[libReporter\]   
-
 * **pipeline.yml**   
 setups main (layered) PATHS and settings
 
+## img
+independent images for buttons, icons and labels
+
 ## lib  
-independent scripts
+software independent scripts
 
    - **lib/classes**   
    independent classes (users, context)
@@ -66,12 +66,10 @@ independent scripts
    - **lib/utils**   
    software independent widgets (Save, Load ...)  
 
-## img
-independent images for buttons, icons and labels
-
 ## software
 software dependent scripts
 
   * maya 
+  * max  
   * nuke
-  * houdini  
+  * houdini
