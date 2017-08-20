@@ -22,7 +22,6 @@
 **Nuke**
 * [init & menu](https://github.com/richteralexander/plex/wiki/init)
 * [gizmos](https://github.com/richteralexander/plex/wiki/gizmos)
-* [arWrite](https://github.com/richteralexander/plex/wiki/arWrite)
 
 **Houdini**
 * init & menu
