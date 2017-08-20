@@ -13,10 +13,10 @@ Based on a project at [Animationsinstitut](http://animationsinstitut.de) of the 
 ***
 
 ### PROJECTS
-For visualization, I use projects I worked on with great people.
-- [Breaking Point](https://vimeo.com/178452618) (Martin Lapp, Johannes Franz)
-- [Animan](https://www.youtube.com/watch?v=CxxzeZg05mE) (Nikolai Maderthoner, Michael Lange)
+For the visualization, I use some of the projects I worked on with great people.
 - [Drool Pool](https://www.youtube.com/watch?v=EueZW6H8Rq0&t=2s) (Christian Leitner, Meike Mueller)
+- [Animan](https://www.youtube.com/watch?v=CxxzeZg05mE) (Nikolai Maderthoner, Michael Lange)
+- [Breaking Point](https://vimeo.com/178452618) (Martin Lapp, Johannes Franz)
 - [Horse Mane](https://vimeo.com/180236213) (Carlos Contreras, Jessica Tegethoff)
 
 
