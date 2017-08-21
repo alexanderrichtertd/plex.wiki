@@ -28,7 +28,7 @@
 * init & menu
 
 **3ds Max**
-* startup
+* [startup](https://github.com/richteralexander/plex/wiki/startup)
 
 ***
 
