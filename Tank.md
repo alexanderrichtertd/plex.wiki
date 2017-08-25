@@ -8,11 +8,9 @@ from tank import Tank
 def init_os()
 def init_software()
 
-tank = Tank()
-
 # properties
-tank.software
-tank.user
-tank.context
-tank.data
+Tank().software
+Tank().user
+Tank().context
+Tank().data
 ```
