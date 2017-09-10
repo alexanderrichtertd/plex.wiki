@@ -48,7 +48,7 @@
 
 **lib/utils**
 * [arDesktop](https://github.com/richteralexander/plex/wiki/arDesktop)
-* arSave/-Load
+* [Save/Load](https://github.com/richteralexander/plex/wiki/save)
 * [arUtil](https://github.com/richteralexander/plex/wiki/arUtil)
 * [SmartLoader](https://github.com/richteralexander/plex/wiki/SmartLoader)
 
@@ -68,7 +68,7 @@
 
 **[Tips](https://github.com/richteralexander/plex/wiki/Tips)**    
 **[FAQs](https://github.com/richteralexander/plex/wiki/FAQs)**  
-**[Open Letter](https://github.com/richteralexander/plex/wiki/open-letter)**
+**[Open Letter](https://github.com/richteralexander/plex/wiki/open-letter)**   
 **[Credits](https://github.com/richteralexander/plex/wiki/Credits)**   
 
 ***
