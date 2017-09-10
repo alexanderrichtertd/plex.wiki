@@ -68,7 +68,8 @@
 
 **[Tips](https://github.com/richteralexander/plex/wiki/Tips)**    
 **[FAQs](https://github.com/richteralexander/plex/wiki/FAQs)**  
-**[Credits](https://github.com/richteralexander/plex/wiki/Credits)**
+**[Open Letter](https://github.com/richteralexander/plex/wiki/open-letter)**
+**[Credits](https://github.com/richteralexander/plex/wiki/Credits)**   
 
 ***
 
