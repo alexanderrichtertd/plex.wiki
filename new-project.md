@@ -29,3 +29,7 @@ PATH:
 
 
 ## Script Layering
+Copy the script you want to overwrite in the higher pipeline on the same relative location with the same name.   
+- new: $project_path/plex/software/nuke/init.py
+- old: plex/software/nuke/init.py
+> The overwriting pipeline needs to have a higher priority: data/pipeline.yml/PATH
