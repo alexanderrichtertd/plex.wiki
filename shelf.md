@@ -4,4 +4,4 @@
 
 All shelves placed in the shelf-folder will be loaded for all pipeline user.
 
-> **TIP**: Restricted permission can avoid unwanted shelf overwrites (after closing Maya).
+> **TIP**: 'READ-ONLY' on the file avoids unwanted shelf overwrites (after closing Maya).
