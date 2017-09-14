@@ -16,4 +16,4 @@ See you there,
 Alex   
 {09.11.2017}
 
-![thanks](https://user-images.githubusercontent.com/9514022/30250814-43df99e6-9655-11e7-98ee-9b3bbb589a25.jpg)
+![thankyou](https://user-images.githubusercontent.com/9514022/30453409-1a3a0760-9999-11e7-8bd9-66be02d3e9cc.jpg)
