@@ -5,7 +5,8 @@
 ```python
 # DEBUGING
 # INIT PLEX PATHS
-sys.path.append(r'D:\Dropbox\github\plex\data') # replace with your data path
+data_path = r'D:\Dropbox\github\plex\data'    # replace with your data path
+sys.path.append(data_path) 
 import pipeline
 pipeline.Setup()
 
