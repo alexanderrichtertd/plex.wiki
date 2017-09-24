@@ -58,7 +58,7 @@ The main idea is to have an overall system which lays the **foundation for the m
  - inform user about processes
  - debug like a king \*bow\*   
 
-![desktop_load](https://user-images.githubusercontent.com/9514022/30782030-6b56bb78-a12a-11e7-967d-3ff990408c0f.gif)
+![desktop_load](https://user-images.githubusercontent.com/9514022/30782643-477e0060-a136-11e7-883d-eadc16fbf0e0.gif)
 
 ## **Projects [realized with]**
 - [Breaking Point](https://vimeo.com/178452618) \[VFX short film 2016\]   
