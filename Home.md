@@ -32,7 +32,6 @@ The main idea is to have an overall system which lays the **foundation for the m
 
 ![structure](https://cloud.githubusercontent.com/assets/9514022/25559030/6c4396a2-2d33-11e7-90a2-add01a986613.png)
 
-
 ## Pipeline Features
 - [x] **Layered Pipeline**
  - master (main pipeline)
