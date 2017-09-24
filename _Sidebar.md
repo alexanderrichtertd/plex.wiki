@@ -50,6 +50,7 @@
 * [arDesktop](https://github.com/richteralexander/plex/wiki/arDesktop)
 * [Save/Load](https://github.com/richteralexander/plex/wiki/save)
 * [arUtil](https://github.com/richteralexander/plex/wiki/arUtil)
+* [arNotice](https://github.com/richteralexander/plex/wiki/arNotice)
 * [SmartLoader](https://github.com/richteralexander/plex/wiki/SmartLoader)
 
  
