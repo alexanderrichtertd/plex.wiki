@@ -1,4 +1,6 @@
+> PATH: lib/libSnapshot
 
+Create screenshot, viewer/viewport and render snapshot images.
 
 ```python
 default_tmp_path = os.path.normpath(os.getenv('DATA_USER_PATH').split(';')[0] + '/tmp_img.jpg')
