@@ -44,7 +44,7 @@
 * [libData](https://github.com/richteralexander/plex/wiki/libData)
 * [libFunc](https://github.com/richteralexander/plex/wiki/libFunc)
 * [libFileFolder](https://github.com/richteralexander/plex/wiki/libFileFolder)
-* libSnapshot
+* [libSnapshot](https://github.com/richteralexander/plex/wiki/libSnapshot)
 
 **lib/utils**
 * [arDesktop](https://github.com/richteralexander/plex/wiki/arDesktop)
