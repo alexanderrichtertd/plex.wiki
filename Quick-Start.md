@@ -6,7 +6,10 @@
 - [PySide](https://pypi.python.org/pypi/PySide)
 
 > Use [pip](https://pypi.python.org/pypi/pip) (package manager) for an easy install.
-
+```cmd
+pip install -U PySide
+pip install pyyaml
+```
 
 ## 2. setup
 1. **Download** [Plex](https://github.com/richteralexander/plex) to your pipeline path
