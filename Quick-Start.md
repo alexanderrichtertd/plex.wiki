@@ -7,6 +7,7 @@
 
 > Use [pip](https://pypi.python.org/pypi/pip) (package manager) for an easy install.
 ```cmd
+python get-pip.py
 pip install -U PySide
 pip install pyyaml
 ```
