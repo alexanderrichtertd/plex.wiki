@@ -2,19 +2,17 @@
 
 ## 1. dependencies (download)
 - [Python 2.7](https://www.python.org/downloads/)
-- [Yaml](https://pypi.python.org/pypi/PyYAML)
-- [Qt.py](https://raw.githubusercontent.com/mottosso/Qt.py/master/Qt.py)
 - [PySide](https://pypi.python.org/pypi/PySide)
 
 > Use [pip](https://pypi.python.org/pypi/pip) (package manager) for an easy install.
 ```cmd
 python get-pip.py
 pip install -U PySide
-pip install pyyaml
 ```
 
-> Qt.py allows Plex to be PySide1/2 and PyQt4/5 independent.   
-> Just copy the Qt.py file into lib/extern
+**INCLUDED** (lib/extern)
+- [yaml](https://pypi.python.org/pypi/PyYAML)
+- [Qt.py](https://raw.githubusercontent.com/mottosso/Qt.py/master/Qt.py)
 
 ## 2. setup
 1. **Download** [Plex](https://github.com/richteralexander/plex) to your pipeline path
