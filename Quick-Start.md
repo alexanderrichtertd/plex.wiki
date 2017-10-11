@@ -4,18 +4,21 @@
 **DESKTOP APP**   
 - [Python 2.7](https://www.python.org/downloads)
 
-**INCLUDED** (exe/_$OS_/site-packages)
+**INCLUDED** (exe/extern)
 - [PySide](https://pypi.python.org/pypi/PySide)
 - [yaml](https://pypi.python.org/pypi/PyYAML)
 - [Qt.py](https://raw.githubusercontent.com/mottosso/Qt.py/master/Qt.py)
 
 ## 2. setup
 1. **Download** [Plex](https://github.com/richteralexander/plex) to your pipeline path
-![download](https://user-images.githubusercontent.com/9514022/31439683-558dffde-ae8d-11e7-8618-9a37fc8e5889.jpg)
+
+![download](https://user-images.githubusercontent.com/9514022/31459764-7106165c-aec4-11e7-850e-653d60c27078.jpg)
+
 - Download ZIP    
 or 
 - `git clone https://github.com/richteralexander/plex.git plex` (using _git bash console_)
-2. **Download** and **copy** the [project](https://github.com/richteralexander/arProject) structure to your project path
+
+2. **Copy** the project template from _plex/project_ to your project path
 
 3. **Set** your configuration:    
  - _plex/data/project/default/project.yml_ (name, path, resolution, ...)
@@ -23,9 +26,9 @@ or
 
 
 ## 3. start software
-execute software: plex/exe (Maya | Nuke | Houdini | arDesktop)
+execute software: _plex/exe_ (Maya | Nuke | Houdini | arDesktop)
 > Tip: Add arDesktop to your OS startup    
-> create shortcuts: _plex/exe/maya.bat_
+> create shortcuts of the software exe
 
 ***
 
