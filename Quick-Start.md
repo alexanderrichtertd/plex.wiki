@@ -1,19 +1,11 @@
 [![plex_01](https://user-images.githubusercontent.com/9514022/29426818-26f9b45e-8388-11e7-9323-a2b5b7746f13.PNG)](https://youtu.be/EtATYVFpBoE)
 
-## 1. dependencies (download)
-> **SKIP THIS** if you work without the Desktop App    
-
+## 1. packages (download)
 **DESKTOP APP**   
-- [Python 2.7](https://www.python.org/downloads/)
+- [Python 2.7](https://www.python.org/downloads)
+
+**INCLUDED** (exe/_$OS_/site-packages)
 - [PySide](https://pypi.python.org/pypi/PySide)
-
-> Use [pip](https://pypi.python.org/pypi/pip) (package manager) for an easy install.
-```cmd
-python get-pip.py
-pip install -U PySide
-```
-
-**INCLUDED** (lib/extern)
 - [yaml](https://pypi.python.org/pypi/PyYAML)
 - [Qt.py](https://raw.githubusercontent.com/mottosso/Qt.py/master/Qt.py)
 
