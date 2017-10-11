@@ -70,8 +70,3 @@
 
 **[FAQs](https://github.com/richteralexander/plex/wiki/FAQs)**  
 **[Credits](https://github.com/richteralexander/plex/wiki/Credits)**   
-
-***
-## arPipeline (history)
-* [Maya (arPipeline)](https://github.com/richteralexander/plex/wiki/Maya-%5BarPipeline%5D)
-* [Nuke (arPipeline)](https://github.com/richteralexander/plex/wiki/Nuke-%5BarPipeline%5D)
