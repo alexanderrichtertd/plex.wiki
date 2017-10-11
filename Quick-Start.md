@@ -1,6 +1,7 @@
 [![plex_01](https://user-images.githubusercontent.com/9514022/29426818-26f9b45e-8388-11e7-9323-a2b5b7746f13.PNG)](https://youtu.be/EtATYVFpBoE)
 
 ## 1. dependencies (download)
+**DESKTOP APP**   
 - [Python 2.7](https://www.python.org/downloads/)
 - [PySide](https://pypi.python.org/pypi/PySide)
 
