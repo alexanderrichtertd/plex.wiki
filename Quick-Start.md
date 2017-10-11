@@ -1,6 +1,8 @@
 [![plex_01](https://user-images.githubusercontent.com/9514022/29426818-26f9b45e-8388-11e7-9323-a2b5b7746f13.PNG)](https://youtu.be/EtATYVFpBoE)
 
 ## 1. dependencies (download)
+> **SKIP THIS** if you work without the Desktop App    
+
 **DESKTOP APP**   
 - [Python 2.7](https://www.python.org/downloads/)
 - [PySide](https://pypi.python.org/pypi/PySide)
@@ -17,6 +19,7 @@ pip install -U PySide
 
 ## 2. setup
 1. **Download** [Plex](https://github.com/richteralexander/plex) to your pipeline path
+![download](https://user-images.githubusercontent.com/9514022/31439683-558dffde-ae8d-11e7-8618-9a37fc8e5889.jpg)
 - Download ZIP    
 or 
 - `git clone https://github.com/richteralexander/plex.git plex` (using _git bash console_)
