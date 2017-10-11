@@ -60,6 +60,8 @@
 
 ***
 
+**[Publications](https://github.com/richteralexander/plex/wiki/Publications)**   
+**[Releases](https://github.com/richteralexander/plex/releases)**    
 **[Code of Conduct](https://github.com/richteralexander/plex/wiki/Code-of-Conduct)**   
 **[How to Contribute](https://github.com/richteralexander/plex/wiki/How-to-Contribute)**      
 
@@ -68,11 +70,6 @@
 **[FAQs](https://github.com/richteralexander/plex/wiki/FAQs)**  
 **[Open Letter](https://github.com/richteralexander/plex/wiki/open-letter)**   
 **[Credits](https://github.com/richteralexander/plex/wiki/Credits)**   
-
-***
-
-**[Publications](https://github.com/richteralexander/plex/wiki/Publications)**   
-**[Releases](https://github.com/richteralexander/plex/releases)**    
 
 ***
 ## arPipeline (history)
