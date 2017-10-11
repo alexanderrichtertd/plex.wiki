@@ -6,6 +6,7 @@
 [Plex Pipeline - 03 - New Project](https://youtu.be/pLII1f0oJLw)   
 
 [Plex Pipeline - 10 - Development Introduction](https://youtu.be/7S6PjIr6PBE)  
+[Plex Pipeline - 11 - Development Configuration](https://youtu.be/uukQS8PGc6k) 
 
 
 ## FMX 2017 - Talk
