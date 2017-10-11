@@ -9,6 +9,7 @@ After a year of development in my spare time, I accomplished that goal. I didn't
 For me, Plex is finished. I will fix any bugs you should encounter and will use Plex for my personal projects and continue new updates this way.
 
 Thank you to Marcus Ottosson, Martin Minsel, Carl Schröter, Vincent Ullmann and Desmond for your support. It was great learning from you guys either active or passive from your own work.    
+  
 And thank you, dear user, for your support.
 
 See you there,   
