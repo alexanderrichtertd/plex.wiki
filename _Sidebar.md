@@ -7,9 +7,6 @@
 * [new project](https://github.com/richteralexander/plex/wiki/new-project)
 * [development](https://github.com/richteralexander/plex/wiki/development)
 
-
-***
-
 ## Structure
 * [Project Structure](https://github.com/richteralexander/plex/wiki/Project-Structure)
 * [Software Pipeline](https://github.com/richteralexander/plex/wiki/Software-Pipeline)
@@ -65,8 +62,6 @@
 
 **[Code of Conduct](https://github.com/richteralexander/plex/wiki/Code-of-Conduct)**   
 **[How to Contribute](https://github.com/richteralexander/plex/wiki/How-to-Contribute)**      
-
-***
 
 **[FAQs](https://github.com/richteralexander/plex/wiki/FAQs)**  
 **[Credits](https://github.com/richteralexander/plex/wiki/Credits)**   
