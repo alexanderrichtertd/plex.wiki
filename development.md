@@ -5,8 +5,12 @@
 ```python
 # DEBUGING
 # INIT PLEX PATHS
-data_path = r'D:\Dropbox\github\plex\data'    # replace with your data path
-sys.path.append(data_path) 
+data_path   = 'D:/plex/exe'    # replace with your data path
+extern_path = data_path + '/windows'
+github_path = data_path + '/windows/github'
+sys.path.append(data_path)
+sys.path.append(extern_path)
+sys.path.append(github_path)
 import pipeline
 pipeline.Setup()
 
