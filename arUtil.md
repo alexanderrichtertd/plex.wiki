@@ -9,7 +9,7 @@ Default UI and functions for new scripts with and without UI.
 ```python
 import os
 
-from PySide import QtGui, QtCore, QtUiTools
+from Qt import QtWidgets, QtGui, QtCore
 
 import libLog
 from arUtil import ArUtil
