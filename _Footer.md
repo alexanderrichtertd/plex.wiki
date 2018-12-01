@@ -1,1 +1,1 @@
-[www.richteralexander.com](http://richteralexander.com/)
+[www.alexanderrichtertd.com](https://www.alexanderrichtertd.com/)
