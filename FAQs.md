@@ -1,3 +1,8 @@
+## ERROR
+**Python and pythonw error**   
+You have to have Python 2.7 installed and the path added to the OS environment PATH.   
+**Check**: open the console and type in "python"
+
 ## GENERAL
 **Plex?**   
 Pipeline Lex (lex, legis [lat.] = law): Pipeline Law 
