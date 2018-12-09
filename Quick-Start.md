@@ -13,13 +13,13 @@ CHECK: open console and type in "python"
 - [Qt.py](https://raw.githubusercontent.com/mottosso/Qt.py/master/Qt.py)
 
 ## 2. setup
-1. **Download** [Plex](https://github.com/richteralexander/plex) to your pipeline path
+1. **Download** [Plex](https://github.com/alexanderrichtertd/plex) to your pipeline path
 
 ![download](https://user-images.githubusercontent.com/9514022/31459764-7106165c-aec4-11e7-850e-653d60c27078.jpg)
 
 - Download ZIP    
 or 
-- `git clone https://github.com/richteralexander/plex.git plex` (using _git bash console_)
+- `git clone https://github.com/alexanderrichtertd/plex.git plex` (using _git bash console_)
 
 2. **Copy** the project template from _plex/project_ to your project path
 
