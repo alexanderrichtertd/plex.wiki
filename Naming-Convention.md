@@ -89,12 +89,12 @@ difR  | diffuse roughness
 | 
 sss    | subsurface scattering color
 sssW   | subsurface scattering weight 
-| 
+ | 
 spec   | specular color (_mostly metal_)
 specR  | specular roughness
 spec2  | specular color 2
 spec2R | specular roughness2
-| 
+ |  
 bmp    | bump map
 norm   | normal map  
 | 
