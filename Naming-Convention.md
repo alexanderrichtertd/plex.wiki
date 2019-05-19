@@ -25,11 +25,11 @@ ANIM | Animating
 FX   | Effects
 LGT  | Lighting
 REND | Rendering
-| 
+-|- 
 PRE  | PREVIZ
 SLAP | SlapComp
 COMP | Compositing
-| 
+-|-
 EDIT | Editing
 GRAD | Grading
 
@@ -40,9 +40,9 @@ short | long
 CHAR | Character
 PROP | Prop
 SET  | Set  
-| 
+-|-
 CAM | Camera
-|
+-|-
 GRP | Group
 
 ***
@@ -86,18 +86,18 @@ short | long
 ------------ | -------------
 dif   | diffuse
 difR  | diffuse roughness   
-| 
+-|- 
 sss    | subsurface scattering color
 sssW   | subsurface scattering weight 
- | 
+-|- 
 spec   | specular color (_mostly metal_)
 specR  | specular roughness
 spec2  | specular color 2
 spec2R | specular roughness2
- |  
+-|-  
 bmp    | bump map
 norm   | normal map  
-| 
+-|-
 trans | transparency
 emis  | emission
 mask  | mask
