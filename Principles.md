@@ -1,4 +1,4 @@
-![pipelining](https://cloud.githubusercontent.com/assets/9514022/24501789/4d818878-154b-11e7-9565-9b8cc4dc62c6.png)
+![docu](https://user-images.githubusercontent.com/9514022/58319139-90322b80-7e19-11e9-8db5-8060c51d059a.jpg)
 
 > * a pipeline is an agreement
 > * help to focus on your TASK
