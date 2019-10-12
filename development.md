@@ -5,12 +5,10 @@
 ```python
 # DEBUGING
 # INIT PLEX PATHS
-data_path = r'D:\Dropbox\github\plex\exe'    # replace with your data path
-sys.path.append(data_path)
-sys.path.append(data_path + '/windows')
-sys.path.append(data_path + '/windows/github')
+# ADD data/pipeline.py to your paths
 import pipeline
 pipeline.Setup()
 
-# HERE happens the action and classes
+# Now you can start scripts and test them
+# while having all the main functions.
 ```
