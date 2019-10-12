@@ -6,8 +6,9 @@
 Add your Python path to the environment variable PATH    
 e.g PATH: C:\Python27;    
 CHECK: open console and type in "python"
+If Python 2.7.xxx shows up you are good.
 
-**INCLUDED** (exe/extern)
+**INCLUDED** (lib/extern)
 - [PySide](https://pypi.python.org/pypi/PySide)
 - [yaml](https://pypi.python.org/pypi/PyYAML)
 - [Qt.py](https://raw.githubusercontent.com/mottosso/Qt.py/master/Qt.py)
@@ -23,22 +24,13 @@ or
 
 2. **Copy** the project template from _plex/project_ to your project path
 
-3. **Set** your configuration:    
- - _plex/data/project/default/project.yml_ (name, path, resolution, ...)
- - _plex/data/project/default/software.yml_ (software version ...)  
+3. **Set** your configuration:
+To make it YOUR project you have to set software version and project paths.    
+ - _data/project/default/project.yml_ (name, path, resolution, ...)
+ - _data/project/default/ddc/maya.yml_ (software version ...)  
 
 
 ## 3. start software
-execute software: _plex/exe_ (Maya | Nuke | Houdini | arDesktop)
+execute software: _exe/windows/maya.bat_ (Maya | Nuke | Houdini | arDesktop)
 > Tip: Add arDesktop to your OS startup    
 > create shortcuts of the software exe
-
-***
-
-## 4. project pipeline [advanced]
-1. copy **plex/data** to **$project/pipeline/data** path    
-2. set $project/pipeline & plex PATHs: _plex/data/pipeline.yml_   
-3. set $project path: _$project/pipeline/data/project/default/project.yml_    
-4. To overwrite scripts in the project pipeline: create the folder and file at the same path location.
-- plex/software/maya/menu.py
-- project/pipeline/software/maya/menu.py
