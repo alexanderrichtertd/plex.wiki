@@ -6,10 +6,10 @@ Tracking of the scripts processes written into the _console_ (info) and _$user.l
 Add this snippet into your script to use the pipeline log system. 
 ```python
 import os   
-import libLog  
+from tank import Tank
 
 TITLE = os.path.splitext(os.path.basename(__file__))[0]   
-LOG   = libLog.init(script=TITLE)
+LOG   = Tank().log.init(script=TITLE)
 ```
   
 ### USE
