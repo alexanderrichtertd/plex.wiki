@@ -67,3 +67,11 @@ software dependent scripts and icons
   * max  
   * nuke
   * houdini
+
+## exe
+executable per OS
+
+  * maya 
+  * max  
+  * nuke
+  * houdini
