@@ -1,9 +1,8 @@
 You are thinking of helping us to advance this project. That is great!
 
 1. Download this project.
-2. Read the **[Code of Conduct](https://github.com/richteralexander/plex/wiki/Code-of-Conduct)**
-
-> pipeline@richteralexander.com
+2. Read the **[Code of Conduct](https://github.com/alexanderrichtertd/plex/wiki/Code-of-Conduct)**
+3. Write me an email at [www.alexanderrichtertd.com](www.alexanderrichtertd.com)
 
 ## code support
 Amazing!   
