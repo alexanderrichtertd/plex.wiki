@@ -27,28 +27,25 @@ configuration for the project (resolution, paths etc.)
   * **project.yml**   
   Project settings and paths
 
-  * **software.yml**   
-  Software settings and paths
+  * **dcc/software.yml**   
+  Software settings and paths for maya, nuke, houdini, ...
 
-  * **rules.yml**   
-  constants and naming rules
+  * **templates.yml**   
+  constants and naming templates
 
   * **script.yml**   
   script settings and paths
 
-  * **style.yml**   
-  script styles
-
 * **user**  
 saves all the user data \[libUser\]
 
-  * **user.log**   
+  * **$user.log**   
   userbasd bebug loggings [\[libLog\]](https://github.com/alexanderrichter/plex/wiki/libLog)
 
-  * **user.yml**   
+  * **$user.yml**   
   user info and data
 
-  * **statistics.yml**   
+  * **$user.stats**   
   user statistics
 
 * **pipeline.yml**   
@@ -60,14 +57,11 @@ independent images for buttons, icons and labels
 ## lib  
 software independent scripts
 
-   - **lib/classes**   
-   independent classes (users, context)
-
    - **lib/utils**   
    software independent widgets (Save, Load ...)  
 
 ## software
-software dependent scripts
+software dependent scripts and icons
 
   * maya 
   * max  
