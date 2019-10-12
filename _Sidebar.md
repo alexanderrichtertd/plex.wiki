@@ -57,7 +57,7 @@
  
 ***
 
-**[Publications](https://github.com/alexanderrichtertd/plex/wiki/Publications)**   
+**[Videos](https://github.com/alexanderrichtertd/plex/wiki/videos)**   
 **[Releases](https://github.com/alexanderrichtertd/plex/releases)**    
 
 **[Code of Conduct](https://github.com/alexanderrichtertd/plex/wiki/Code-of-Conduct)**   
