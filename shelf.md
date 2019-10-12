@@ -5,3 +5,15 @@
 All shelves placed in the shelf-folder will be loaded for all pipeline user.
 
 > **TIP**: 'READ-ONLY' on the file avoids unwanted shelf overwrites (after closing Maya).
+
+***
+
+> custom shelf path: data/project/§project/dcc/maya.yml
+
+``` python
+#
+SHELF:
+  GEO:
+    - temp: l='Nothing', command='print("nothing")', dcc='', image='shelf_default.png'
+```
+> HEADER and FOOTER will be loaded on all shelves.
