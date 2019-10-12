@@ -19,5 +19,5 @@ LOG.info/debug/warning/critical(STRING) # console  - inform the user about proce
 LOG.error(STRING, exc_info=True)        # log file - debug informations
 ```
 
-> `$pipeline/data/user/$user/$user.log`   
-> WINDOWS: $pipeline\data\user\arichter\arichter.log     
+> `data/user/$user/$user.log`   
+> WINDOWS: data\user\arichter\arichter.log     
