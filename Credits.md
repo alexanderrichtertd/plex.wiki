@@ -4,9 +4,7 @@ Dear friends,
 
 When I started working on **Plex** the idea was to break with the status quo and give people working on film projects a great base. I wanted to provide a great framework to build on and an advanced documentation so you feel informed of how to start and proceed your own project.
 
-After a year of development in my spare time, I accomplished that goal. I didn't want to build a system of tools but give you a fundament framework accomplishing 90% of your daily work with control and understanding of your own workflow.
-
-For me, Plex is finished. I will fix any bugs you should encounter and will use Plex for my personal projects and continue new updates this way.
+After a year of development in my spare time, I accomplished that goal. I didn't want to build a system of tools but give you a fundamental framework accomplishing 90% of your daily work with control and understanding of your own workflow.
 
 Thank you to Marcus Ottosson, Martin Minsel, Carl Schröter, Vincent Ullmann and Desmond for your support. It was great learning from you guys either active or passive from your own work.    
   
