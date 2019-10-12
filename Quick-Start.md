@@ -24,8 +24,8 @@ or
 
 2. **Copy** the project template from _plex/project_ to your project path
 
-3. **Set** your configuration:
-To make it YOUR project you have to set software version and project paths.    
+3. **Set** your configuration:   
+Set software versions and paths and the main project path.    
  - _data/project/default/project.yml_ (name, path, resolution, ...)
  - _data/project/default/ddc/maya.yml_ (software version ...)  
 
