@@ -1,7 +1,7 @@
 [![plex_02](https://user-images.githubusercontent.com/9514022/29426819-26fc33f0-8388-11e7-97b9-305a0e9f3a87.PNG)](http://youtu.be/QluO92LbPQ0?a)
 
-> **PATH**: plex/software/$software/plugins   
-> **ENV**: plex/data/project/default/software.yml
+> **PATH**: software/$software/plugins   
+> **ENV**: data/project/default/software.yml
 
 ***
 
