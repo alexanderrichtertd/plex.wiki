@@ -36,7 +36,7 @@
 * [Principles](https://github.com/alexanderrichtertd/plex/wiki/Principles)
 * [Structure](https://github.com/alexanderrichtertd/plex/wiki/Pipeline-Structure)
 * [Data [yml]](https://github.com/alexanderrichtertd/plex/wiki/Data-%5Byml%5D)
-* [Environment Variables](https://github.com/alexanderrichtertd/plex/wiki/https://github.com/alexanderrichtertd/plex/wiki/Environment-Variables)
+* [Environment](https://github.com/alexanderrichtertd/plex/wiki/Environment)
 
 ## Scripts
 **lib**
