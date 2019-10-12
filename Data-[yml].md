@@ -3,7 +3,7 @@
 
 ### [data/project/$project]   
 **project** - settings & paths for the project   
-**software** - settings & paths for the software   
+**dcc/maya** - settings & paths for the software   
 **scripts** -settings & paths for the scripts   
 
 ### [data/user/$user]   
@@ -12,7 +12,7 @@
 
 
 # Guideline
-UPPERCASE: for dictonarys   
+UPPERCASE: for dictionary   
 > MAYA:   
 >   path: C:/Program Files/Autodesk/Maya2017/maya.exe    
 >   version: 2017
