@@ -20,7 +20,7 @@ If Python 2.7.xxx shows up you are good.
 
 - Download ZIP    
 or 
-- `git clone https://github.com/alexanderrichtertd/plex.git plex` (using _git bash console_)
+- `git clone https://github.com/alexanderrichtertd/plex.git plex` (using _console with git installed_)
 
 2. **Copy** the project template from _plex/project_ to your project path
 
