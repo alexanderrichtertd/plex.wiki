@@ -45,6 +45,7 @@
 * [software](https://github.com/alexanderrichtertd/plex/wiki/software)
 * context
 * [pipelog](https://github.com/alexanderrichtertd/plex/wiki/pipelog)
+* pipestats
 * [pipefunc](https://github.com/alexanderrichtertd/plex/wiki/pipefunc)
 * [snapshot](https://github.com/alexanderrichtertd/plex/wiki/snapshot)
 
