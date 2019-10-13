@@ -1,17 +1,17 @@
 ![docu](https://user-images.githubusercontent.com/9514022/58319139-90322b80-7e19-11e9-8db5-8060c51d059a.jpg)
 
 > * a pipeline is an agreement
-> * help to focus on your TASK
+> * helps to focus on your task
 > * change and evolve
 > * can´t replace communication   
-> (but can minimize unnecessary ones)
+> (but minimize unnecessary ones)
 
 
 ## **SSTP**
 * simple (code, user/script understanding)
-* smart (small but surprisingly easy)
-* transparent (you know what you use)
-* performance (fast loading & execution - no one should wait)
+* smart (complex and flexible but easy to understand)
+* transparent (you understand how and why)
+* performance (fast and easy loading & execution - no one should wait)
 
 
 ## **DEVELOPMENT**
@@ -19,16 +19,13 @@
 
 * **performance**
   * optimized core scripts
-  * git for script & plugin versioning
-  * script baked instead of configs
-    * logging
-  * just two config layer (project & user)
-  * no parallel multi OS
+  * git versioning
+  * only two configuration layers (project & user)
+  * multi OS but not parallel
 
 * **reuse**
   * libraries
-  * parenting
-  * UI
+  * parenting (lib, arUtil, software.py)
 
 * **independent**
   * project
@@ -38,53 +35,48 @@
 
 * **scripts**
   * **data** - project dependent
-  * **lib** - indepentend scripts
-  * **img** - indepentend script images
-  * **software** - software dependent scripts
+  * **lib** - independent scripts
+  * **img** - independent script images
+  * **software** - software dependent scripts and images
 
 * **UI**
   * **Placement**    
-    UI files are in a folder after the script (ui/script.ui)
+    UI files are in the script sub folder (ui/script.ui)
   * **Usability**    
-    As much care as goes into the process should go into handling it.
+    As much care as into the process should go into handling it.
   * **Style**    
-    Is consistent through all scripts and static style is defined inside the UI file.
+    Consistent through all scripts while static styles are defined inside the .ui file.
   * **Parenting**    
-    arUtil: _One ui to rule them all_ which adds basic functions and rules.
+    arUtil: _One ui to rule them all_ which adds basic functions and styles.
   * **simple & consistent**    
-    Always same looking and handling
+    Same looking and handling
   * **keyboard driven**    
     RETURN: Accept | ESC: Close
   * **important** must be first selected
   * **intuitive**
   * **less is more** in terms of interaction
 
-* **code updates**
-  * patch day (once a week/month)
-  * not before away time (weekends, evening holidays)
-  * transparent update (clear day, logs, update popups)
-
 * **versioning**
-  * data - software version (Maya 2017, NukeX 10.5)
+  * data - software version (Maya 2019, NukeX 12)
   * git  - scripts, plugins (no path redirecting)
 
 * **understandable**
   * structure
   * readability before complexity
-  * tooltips & help
-  * default UI & functions
+  * tooltips and help
+  * default UI and library functions
 
 * **closed modular** 
-  * add | change | delete without breaking
-  * can't exclude parts full functional
+  * add | change | delete without breaking the whole pipeline
+  * pipeline tool first independent second
 
 * **specific before general**
   * project data before pipeline 
-  * user data before project (overwritable)
+  * user data before project (over writable)
 
 * **explicit over implicit**
-  * ```libImg.get_data() (instead get_data())```
-  * ```from PySide import QtGui (instead *)```
+  * ```Tank().get_data() (instead local get_data())```
+  * ```from PySide import QtGui (instead from PySide import *)```
 
 * **extras**
   * achievement
@@ -93,7 +85,7 @@
   * instant help
 
 ## RIGHTS
-Rights provide different ways of changing settings in the pipeline. They help define the importants for the different departments.
+Rights provide different ways to change settings in the pipeline. 
 - **admin** (super): project independent admin.
    - king of the hill (all projects)
 - **pipeline** (admin): project dependent admin + development extras
