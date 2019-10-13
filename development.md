@@ -3,12 +3,10 @@
 ![plex_11_dev_config](https://user-images.githubusercontent.com/9514022/30291358-ea660196-9732-11e7-8e3d-73ea159ff91d.png)
 
 ```python
-# DEBUGING
-# INIT PLEX PATHS
+# DEBUGING - Init PLEX paths
 # ADD data/pipeline.py to your paths
 import pipeline
 pipeline.Setup()
 
-# Now you can start scripts and test them
-# while having all the main functions.
+# You now have access to the pipeline tools
 ```
