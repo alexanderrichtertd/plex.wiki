@@ -4,10 +4,10 @@ Manages the **overall connections** between different states and **tasks** of a 
 To keep the process consistent, understandable and connected. 
 
 ## SOFTWARE
-- [x] version (Maya 2015) 
-- [x] handles (+-5)
+- [x] version (Maya 2019) 
 - [x] task
 - [x] format (in & out)
+- [x] others
 
 ## FORMATS
 TASK   | INPUT   | OUTPUT
@@ -30,4 +30,4 @@ RENDER |  .mb    | .exr (16 bit)
 - prerun time for simulation
 
 **Handles : 5**
-- pre- and postrun time for edit
+- pre- and postrun time for the edit
