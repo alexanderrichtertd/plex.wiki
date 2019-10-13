@@ -13,8 +13,8 @@ The basic idea is to handle the file and folder structure, setup basic rules and
 
 [![plex_00_introduction](https://user-images.githubusercontent.com/9514022/29458175-179be8ba-841e-11e7-8be7-a83b0a37b28e.PNG)](https://youtu.be/gqRailvSmtw)
 
-## Environment [in development]
-- [x] **OS**: Windows (| Linux | Mac)
+## Environment
+- [x] **OS**: Windows | Linux | Mac
 - [x] **Software**: Maya 2018+ | Houdini 15+ | 3ds Max 2018+ | Nuke 12+ | ...
 - [x] **Renderer**: Arnold | RenderMan | Mantra | V-Ray | ...
 
