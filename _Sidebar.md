@@ -54,6 +54,8 @@
 * [arSave/arLoad](https://github.com/alexanderrichtertd/plex/wiki/save)
 * [arUtil](https://github.com/alexanderrichtertd/plex/wiki/arUtil)
 * [arNotice](https://github.com/alexanderrichtertd/plex/wiki/arNotice)
+* [arSmartLoader](https://github.com/alexanderrichtertd/plex/wiki/SmartLoader)
+
  
 ***
 
