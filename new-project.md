@@ -1,35 +1,40 @@
 [![plex_03](https://user-images.githubusercontent.com/9514022/29426820-26fdb978-8388-11e7-98a7-febf3887ce4d.PNG)](https://youtu.be/pLII1f0oJLw)
 
-
 ## Data Overwrite
 
-How to create a new project and just overwrite the data/configuration files?
+Create a new project and and overwrite the data/configuration files.
 
-1. Copy _data_ folder from your main pipeline to your project.
-> PATH: _plex/data_ copy to _$project/pipeline/data_
+1. Copy the _data and exe_ folder from your main pipeline to your project pipeline folder.
+> EXAMPLE: Copy _plex/data_  to _$project/pipeline/data_
 
-2. change the _data files_ to match your project (resolution, paths, ...)    
-Add the project path to _pipeline.yml_ so the main pipeline is below the current.   
-> You can use _$this_ command for the current path.
+2. Edit and change the order of the project path in _pipeline.yml_ so the main pipeline is below the current ($this).   
+
+3. change the _data configurations_ to match your project (name, resolution, paths, ...)    
 
 ```yaml
-# plex/data/pipeline.yml
+# data/pipeline.yml
 
+# ORDER: top to bottom (local, project, master)
+# if top doesnt exist: next
+# use $this for current location
 PATH:
     # 1.local (dev & debug)
-    - C:\sandbox
+    - sandbox: C:\sandbox
+
     # 2.project (production)
-    - $this
+    - project: D:\project
+
     # 3.pipeline (master)
-    - D:\plex
+    - master:  $this # D:\plex
 ```
 
 3. start your software from the project.
-> PATH: $project/pipeline/exe
+> EXAMPLE: $new_project/pipeline/exe
 
 
-## Script Layering
-Copy the script you want to overwrite in the higher pipeline on the same relative location with the same name.   
-- new: $project_path/plex/software/nuke/init.py
-- old: plex/software/nuke/init.py
-> The overwriting pipeline needs to have a higher priority: data/pipeline.yml/PATH
+## Script Layering: Override and Add
+You can override an existing script in your higher project by putting in the same folder as the sub pipeline.
+- NEW: $project_path/plex/software/nuke/menu.py
+- OLD: plex/software/nuke/menu.py
+> The pipeline needs to have a higher priority: data/pipeline.yml - PATH
+You can also just add new scripts to the your project which only can be used there.
