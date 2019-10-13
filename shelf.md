@@ -13,9 +13,9 @@ All shelves placed in this folder will be loaded for all pipeline user.
 > custom shelf path: data/project/default/dcc/maya.yml - ['SHELF']
 
 ``` python
-#
+# ADD a GEO shelf with one shelf button
 SHELF:
   GEO:
     - temp: l='Nothing', command='print("nothing")', dcc='', image='shelf_default.png'
 ```
-> HEADER and FOOTER will be loaded on all shelves.
+> The header HEADER and FOOTER buttons will be loaded on ALL shelves.
