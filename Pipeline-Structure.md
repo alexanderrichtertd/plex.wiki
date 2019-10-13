@@ -1,4 +1,4 @@
-![dependencies](https://cloud.githubusercontent.com/assets/9514022/25559029/68275e50-2d33-11e7-8e1d-e0526431d035.png)
+![pipeline_dependencies](https://user-images.githubusercontent.com/9514022/66722740-c8122d80-ee11-11e9-843f-44e8bbfa99f7.jpg)
 
 ## PATHS
 The starting level defines the dependency level. Should you start at _project level_ the _local level_ will be ignored and everything missing on the _project level_ will be compensated by the _master level_.   
