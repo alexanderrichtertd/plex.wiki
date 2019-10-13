@@ -28,7 +28,7 @@
 >   - 872
 ```
 
-# environment 
+## environment 
 - OS, PYTHON_VERSION
 - PIPELINE_PATH   
 - PROJECT_NAME, PROJECT_PATH    
@@ -38,8 +38,8 @@
 - DATA_PATH, DATA_PROJECT_PATH, DATA_USER_PATH
 - SOFTWARE, SOFTWARE_PATH, SOFTWARE_VERSION   
 
-# config commands   
-## !join
+## config commands   
+### !join
 Combines yml variables with strings.
 
 ```
@@ -50,7 +50,7 @@ Combines yml variables with strings.
 !join [*PROJECT, /00_user]    
 ```
 
-## !env
+### !env
 Replaces the variable with the environment variables.   
 On multiple environment variables it will return all paths divided by a semicolon.
 ```
@@ -61,7 +61,7 @@ On multiple environment variables it will return all paths divided by a semicolo
 "master/software/scripts;project/software/scripts"
 ```
 
-## !env_first
+### !env_first
 Replaces the variable with the environment variables.   
 ```
 # Use
