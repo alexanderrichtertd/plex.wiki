@@ -4,6 +4,7 @@
 
 ![arutil_origin](https://user-images.githubusercontent.com/9514022/31863212-f4184694-b74a-11e7-97e2-63ef1d229d3a.png)
 
+## How to use
 Default UI and functions for new scripts with and without UI.
 
 ```python
@@ -11,13 +12,14 @@ import os
 
 from Qt import QtWidgets, QtGui, QtCore
 
-import libLog
+from tank import Tank
 from arUtil import ArUtil
+
 
 #*********************************************************************
 # VARIABLE
 TITLE = os.path.splitext(os.path.basename(__file__))[0]
-LOG   = libLog.init(script=TITLE)
+LOG   = Tank().log.init(script=TITLE)
 
 
 #*********************************************************************
