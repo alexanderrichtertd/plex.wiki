@@ -1,27 +1,32 @@
 ### [data] 
-**pipeline** - settings & paths for the pipeline    
+**pipeline.yml** - Settings and paths for the pipeline    
 
 ### [data/project/$project]   
-**project** - settings & paths for the project   
-**dcc/maya** - settings & paths for the software   
-**scripts** -settings & paths for the scripts   
+**project.yml** - Settings and paths for the project (rigging, lighting, ...)
+**scripts.yml** - Settings and paths for the scripts (arSave, arLoad, ...)   
+**notice.yml** - Popup messages for information, warning and errors  
+**dcc/maya.yml** - Settings & paths for the software (menu, shelf, open, save)
 
 ### [data/user/$user]   
-**user** - informations and settings for the user   
-**project** - means an overwrite of the project settings (if set in pipeline.yml)   
+**$user.yml** - User settings
+**$user.stats** - User statistics
+**user.log** - User loggings
 
+**Overwrite project settings per user:**
+**project.yml** - If allowed in pipeline.yml this user will use his custom settings.   
 
+```python
 # Guideline
-UPPERCASE: for dictionary   
+# UPPERCASE: for dictionary   
 > MAYA:   
 >   path: C:/Program Files/Autodesk/Maya2017/maya.exe    
 >   version: 2017
 
-lowercase: for list or ones (except: ENV)
+# lowercase: for list or ones (except: ENV)
 > resolution:
 >   - 2048
 >   - 872
-
+```
 
 # config commands   
 ## !join
