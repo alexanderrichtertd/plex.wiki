@@ -40,22 +40,21 @@
 ## Scripts
 **lib**
 * [tank](https://github.com/alexanderrichtertd/plex/wiki/tank)
-* [users](https://github.com/alexanderrichtertd/plex/wiki/users)
 * [software](https://github.com/alexanderrichtertd/plex/wiki/software)
 * context
+* [users](https://github.com/alexanderrichtertd/plex/wiki/users)
+* [pipefunc](https://github.com/alexanderrichtertd/plex/wiki/pipefunc)
 * [pipelog](https://github.com/alexanderrichtertd/plex/wiki/pipelog)
 * pipestats
-* [pipefunc](https://github.com/alexanderrichtertd/plex/wiki/pipefunc)
 * [snapshot](https://github.com/alexanderrichtertd/plex/wiki/snapshot)
 
-**lib/utils**
+**lib/apps**
+* [arUtil](https://github.com/alexanderrichtertd/plex/wiki/arUtil)
 * [arDesktop](https://github.com/alexanderrichtertd/plex/wiki/arDesktop)
 * [arSave/arLoad](https://github.com/alexanderrichtertd/plex/wiki/save)
-* [arUtil](https://github.com/alexanderrichtertd/plex/wiki/arUtil)
 * [arNotice](https://github.com/alexanderrichtertd/plex/wiki/arNotice)
 * [arSmartLoader](https://github.com/alexanderrichtertd/plex/wiki/SmartLoader)
 
- 
 ***
 
 **[Videos](https://github.com/alexanderrichtertd/plex/wiki/videos)**   
