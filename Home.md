@@ -18,6 +18,8 @@ The basic idea is to handle the file and folder structure, setup basic rules and
 - [x] **Software**: Maya 2018+ | Houdini 15+ | 3ds Max 2018+ | Nuke 12+ | ...
 - [x] **Renderer**: Arnold | RenderMan | Mantra | V-Ray | ...
 
+![ui_software](https://user-images.githubusercontent.com/9514022/66713681-02e27a00-edae-11e9-91d2-0eb5b73565ee.gif)
+
 ## Project Features
 - [x] vfx, animation & game production management system
 - [x] file & folder management (settings | create | save | load | publish)
