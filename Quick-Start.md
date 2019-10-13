@@ -3,10 +3,9 @@
 ## 1. packages (download)
 **DESKTOP APP**
 - [Python 2.7](https://www.python.org/downloads) (need install)       
-Add your Python path to the environment variable PATH    
+Make sure to set your Python path to the environment variable PATH    
 e.g PATH: C:\Python27;    
-CHECK: open console and type in "python"
-If Python 2.7.xxx shows up you are good.
+**CHECK:** Open console and type "python".
 
 **INCLUDED** (lib/extern)
 - [PySide](https://pypi.python.org/pypi/PySide)
