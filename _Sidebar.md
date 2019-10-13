@@ -34,8 +34,8 @@
 
 ## Development
 * [Principles](https://github.com/alexanderrichtertd/plex/wiki/Principles)
-* [Structure](https://github.com/alexanderrichtertd/plex/wiki/Pipeline-Structure)
-* [Data [yml]](https://github.com/alexanderrichtertd/plex/wiki/Data-%5Byml%5D)
+* [Structure](https://github.com/alexanderrichtertd/plex/wiki/Structure)
+* [Configs/Data [yml]](https://github.com/alexanderrichtertd/plex/wiki/Data-%5Byml%5D)
 * [Environment](https://github.com/alexanderrichtertd/plex/wiki/Environment)
 
 ## Scripts
