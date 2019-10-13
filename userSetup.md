@@ -1,12 +1,11 @@
-> **PATH**: plex/software/maya/userSetup.py
+> **PATH**: software/maya/userSetup.py
 
-**userSetup.py** sets up Maya after its start: adds menu, shelves, ...
+**userSetup.py** sets up Maya during its start: adds menu, shelves, ...
 
-## Menu
-> **PATH**: plex/software/maya/userSetup.py   
-> **DATA**: $project/data/project/$project/software.yml - ['SOFTWARE']['MENU']
+## Menu, Shelf, Setup, Rendersettings
+> **DATA**: data/project/$project/maya.yml - ['MENU']/['SHELF']/['SETUP']/['RENDERSETTINGS']
 
-The menu will be added from _software.yml_. So it is possible to change its appearance in every project without changing the code.
+The menu and shelf will be added from _maya.yml_. It is possible to change its appearance in every project without changing the code. You can also modify the scene setup and rendersettings inside this configuration file.
 
-> **CAUTION**: Adding menu items to the code (_userSetup.py_) instead of the data file (_software.yml_) adds them to all projects.
+> **WARNING**: Adding menu items to the code (_userSetup.py_) instead of the data file (_maya.yml_) adds them to all projects.
 
