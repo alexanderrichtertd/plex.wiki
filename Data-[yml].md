@@ -32,18 +32,26 @@
 ## !join
 combines yml variables with strings
 
-> path: &PROJECT D:/Dropbox/arPipeline   
-> user: !join [*PROJECT, /00_user]    
+```python
+# CREATE variable
+&PROJECT D:/Dropbox/project_name
 
+# USE variable  
+!join [*PROJECT, /00_user]    
+```
 
 ## !env
 replaces the first variable with ENV_VAR.   
 On multiple ENV_VAR it will return all paths divided by a semicolon.
-> !env ['SOFTWARE_PATH', /scripts]   
-> "master/software/scripts;project/software/scripts"
+```python
+!env ['SOFTWARE_PATH', /scripts]   
+"master/software/scripts;project/software/scripts"
+```
 
 ## !env_first
 replaces the first variable with the first ENV_VAR.   
 On multiple ENV_VAR it will return just the first path.
-> !env_first ['SOFTWARE_PATH', /scripts]   
-> "master/software/scripts"
+```python
+!env_first ['SOFTWARE_PATH', /scripts]   
+"master/software/scripts"
+```python
