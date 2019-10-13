@@ -19,17 +19,16 @@ e.g PATH: C:\Python27;
 
 - Download ZIP    
 or 
-- `git clone https://github.com/alexanderrichtertd/plex.git plex` (using the console with git installed)
+- `git clone https://github.com/alexanderrichtertd/plex.git plex`    (using the console with git installed)
 
-2. **Copy** the project template from _plex/project_ to your project path
+2. **Copy** the _project template folder_ to your project path
 
-3. **Set** your configuration:   
-Set software versions and paths and the main project path.    
+3. **Set** your configurations:   
+Set software versions, paths and the main project path.    
  - _data/project/default/project.yml_ (name, path, resolution, ...)
  - _data/project/default/ddc/maya.yml_ (software version ...)  
 
 
 ## 3. start software
 execute software: _exe/windows/maya.bat_ (Maya | Nuke | Houdini | arDesktop)
-> Tip: Add arDesktop to your OS startup    
-> create shortcuts of the software exe
+> Tip: Add arDesktop to your OS startup and create shortcuts of the software executables.
