@@ -19,7 +19,7 @@ e.g PATH: C:\Python27;
 
 - Download ZIP    
 or 
-- `git clone https://github.com/alexanderrichtertd/plex.git plex` (using _console with git installed_)
+- `git clone https://github.com/alexanderrichtertd/plex.git plex` (using the console with git installed)
 
 2. **Copy** the project template from _plex/project_ to your project path
 
