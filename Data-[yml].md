@@ -28,6 +28,18 @@
 >   - 872
 ```
 
+# environment 
+- OS, PYTHON_VERSION
+- PIPELINE_PATH    
+***
+- DATA_PATH, DATA_USER_PATH
+- IMG_PATH
+- LIB_PATH, UTILS_PATH
+- DATA_PATH, DATA_PROJECT_PATH, DATA_USER_PATH
+- SOFTWARE, SOFTWARE_PATH, SOFTWARE_VERSION   
+***
+- PROJECT_NAME, PROJECT_PATH   
+
 # config commands   
 ## !join
 Combines yml variables with strings.
