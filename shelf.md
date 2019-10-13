@@ -16,6 +16,6 @@ All shelves placed in this folder will be loaded for all pipeline user.
 # ADD a GEO shelf with one shelf button
 SHELF:
   GEO:
-    - temp: l='Nothing', command='print("nothing")', dcc='', image='shelf_default.png'
+    - cool_script: l='Some script', command='print("nothing")', dcc='', image='shelf_default.png'
 ```
 > The header HEADER and FOOTER buttons will be loaded on ALL shelves.
