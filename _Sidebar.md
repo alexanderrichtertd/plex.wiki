@@ -24,11 +24,11 @@
 * [init & menu](https://github.com/alexanderrichtertd/plex/wiki/init)
 * [gizmos](https://github.com/alexanderrichtertd/plex/wiki/gizmos)
 
-**Houdini**
-* init & menu
-
 **3ds Max**
 * [startup](https://github.com/alexanderrichtertd/plex/wiki/startup)
+
+**Houdini**
+* init & menu
 
 ***
 
