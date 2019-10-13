@@ -1,7 +1,8 @@
 ## DEFAULT SHELF
 > **PATH**: software/maya/shelf   
 
-![shelf](https://user-images.githubusercontent.com/9514022/27769848-6c8673e6-5f33-11e7-845d-341df5552d9d.PNG)
+![arshelf](https://cloud.githubusercontent.com/assets/9514022/17834413/5cf0f574-673f-11e6-982a-cbd7a0a30833.png)
+[Example]
 
 All shelves placed in this folder will be loaded for all pipeline user.
 
