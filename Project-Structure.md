@@ -12,10 +12,17 @@ Easier to switch if the artist is working on more tasks at once. Generalistic ap
 
 ## Directory
 * **00_pipeline** - custom settings, plugins & scripts for the show
-* **05_user** - private space to save junk and test
+* **05_sandbox** - private space to save junk and tests
   * arichter
 
-* **10_preproduction**
+* 10_planning
+  * festival
+  * meetings
+  * presentation
+  * promotion
+  * making_of  
+
+* **20_pre**
   * reference
   * rnd
   * screenplay
@@ -23,39 +30,35 @@ Easier to switch if the artist is working on more tasks at once. Generalistic ap
   * storyboard
   * animatic
 
-* **20_footage** - common assets, shaders & textures
-  * SHD
-  * TEX
-  * HDRI
-  * SCENE
+* **25_footage** - common assets, shaders & textures
+  * shader
+  * texture
+  * hdri
+  * scene
 
 * **30_assets** 
-  * assetName 
+  * asset_name 
      * GEO, RIG, SHD(, TEX)
+       * WORK, PUBLISH
 
 * **40_shots** (s010, s020 ...)
   * s010
     * ANIM, FX, LGT, COMP
+       * WORK, PUBLISH
 
 * **45_render**
   * s010
      * ANIM (playblasts), FX (tech render), LGT, COMP
+       * WORK, PUBLISH
 
-* **50_edit**
-  * cut
+* **50_post**
+  * edit
+     * cut
      * sound
      * music
   * grade
   * mov - edited & graded movie files. RENDER for the whole film
-  * final - every format of the final product
-
-* 60_planning
-  * festival
-  * meetings
-  * presentation
-  * promotion
-  * makingOf  
-
+  * deliver - every format of the final product
 
 ## Status
 ### WORK	
