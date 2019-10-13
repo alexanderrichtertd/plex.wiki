@@ -1,4 +1,4 @@
-> **PATH**: plex/lib/utils/arUtil.py
+> **PATH**: lib/apps/arUtil.py
 
 ![arutil](https://user-images.githubusercontent.com/9514022/31863123-4e6ca98e-b749-11e7-9828-95e61f72fb21.PNG)
 
