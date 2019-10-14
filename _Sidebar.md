@@ -59,9 +59,7 @@
 
 **[Videos](https://github.com/alexanderrichtertd/plex/wiki/videos)**   
 **[Releases](https://github.com/alexanderrichtertd/plex/releases)**    
-
-**[Code of Conduct](https://github.com/alexanderrichtertd/plex/wiki/Code-of-Conduct)**   
-**[How to Contribute](https://github.com/alexanderrichtertd/plex/wiki/How-to-Contribute)**      
+**[Contribute](https://github.com/alexanderrichtertd/plex/wiki/How-to-Contribute)**      
 
 **[FAQs](https://github.com/alexanderrichtertd/plex/wiki/FAQs)**  
 **[Credits](https://github.com/alexanderrichtertd/plex/wiki/Credits)**   
