@@ -1,50 +1,33 @@
 > **Singleton**: Just one object of this class will be created.   
 
 ```python
-def setup(user_id=os.getenv('username'))
+from tank import Tank
 
-def create(user_id=os.getenv('username'), name=os.getenv('username'), 
+Tank().setup(user_id=os.getenv('username'))
+
+Tank().create(user_id=os.getenv('username'), name=os.getenv('username'), 
            settings = {}, rights = 'artist')
-
-def __call__(self)
 
 
 #************************
 # VARIABLES
-@property
-def id()
-
-@property
-def initial()
-
-@property
-def name()
-
-@property
-def rights()
-
+id
+initial
+name
+rights
+is_admin
 
 #************************
 # EXTRAS
-@property
-def data_path()
-
-@property
-def user_path()
-
-@property
-def local_path()
-
-@property
-def is_admin()
-
+data_path
+data_user_path
+stats_path
+log_path
+sandbox_path
 
 #************************
 # FUNCTIONS
-def read_data()
-
-def write_data(scriptSettings)
-
-def delete_data()
+write_data(scriptSettings)
+delete_data
 
 ```
