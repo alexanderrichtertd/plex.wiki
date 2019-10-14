@@ -1,7 +1,6 @@
-> load everything everywhere
-- fast
-- intuitive
-- keyboard-driven
+> IN DEVELOPMENT
+
+A quick and everywhere accessable loader that allows you with simple typing to load everything everywhere.
 
 
 ## Start
@@ -54,7 +53,7 @@ up & down     | select different options (software: maya, nuke)
   End of project -> rendering/compositing. Evening -> Publish
 - Who?   
   Preference & history    
-  Last use as preselection
+  Last use as pre selection
 - What?   
   Work position     
   Animation -> shots in Maya
