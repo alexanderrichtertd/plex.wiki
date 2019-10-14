@@ -5,12 +5,39 @@ Main class which combines all the important classes in terms of information and 
 ```python
 from tank import Tank
 
-def init_os()
-def init_software()
+# Start Maya
+Tank().start_software("maya")
 
-# properties
+#*******************************************************************
+# PROPERTIES
+
+# GET software class
 Tank().software
+
+# GET user class
 Tank().user
+
+# GET user class
 Tank().context
+
+# GET logger
+Tank().log
+
+#*******************************************************************
+# DATA
+
+# GET all config data as dict
 Tank().data
+
+# GET project.yml
+Tank().data_project
+
+# GET current dcc/$software.yml
+Tank().data_software
+
+# GET script.yml
+Tank().data_script
+
+# GET notice.yml
+Tank().data_notice
 ```
