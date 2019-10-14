@@ -6,7 +6,8 @@ Main class which combines all the important classes in terms of information and 
 from tank import Tank
 
 # Start Maya
-Tank().start_software("maya")
+Tank().start_software(software="maya", open_file="/servers/project/test.ma")
+
 
 #*******************************************************************
 # PROPERTIES
@@ -22,6 +23,7 @@ Tank().context
 
 # GET logger
 Tank().log
+
 
 #*******************************************************************
 # DATA
