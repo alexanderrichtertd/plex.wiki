@@ -7,8 +7,8 @@ Tank().setup(user_id=os.getenv('username'))
 
 Tank().create(user_id=os.getenv('username'),   
               name=os.getenv('username'),   
-              settings = {},    
-              rights = 'artist')
+              settings={},    
+              rights='artist')
 
 
 #************************
