@@ -19,8 +19,6 @@ name
 rights
 is_admin
 
-#************************
-# EXTRAS
 data_path
 data_user_path
 stats_path
