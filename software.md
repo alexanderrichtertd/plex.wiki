@@ -1,19 +1,14 @@
 > **Singleton**: Just one object of this class will be created.   
 
-Set software ENV variables, holds current software variables, start software package and add software specific menus and functions.
+
 
 ```python
-from software import Software
-soft = Software.setup('nuke')
-soft.start()
+# START software
+# USE tank to get the current software class
 
-#************************
-# FUNCTIONS
-def setup(STR software)
-def add_env()
-
-#************************
-def start(software, open_file='')
+from tank import Tank
+Tank().start_software(software='maya', open_file='')
+# Will use software/maya/maya_dcc.py which is a child of lib/software.py
 ```
 ## add_menu
 generates menu informed by the config (software/$SOFTWARE/MENU)  
