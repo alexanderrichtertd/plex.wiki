@@ -1,3 +1,5 @@
+> **Singleton**: Just one object of this class will be created.   
+
 ```python
 def setup(user_id=os.getenv('username'))
 
