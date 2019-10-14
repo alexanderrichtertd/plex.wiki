@@ -21,6 +21,6 @@ Git is an advanced system for tracking and versioning. There is no need to reinv
 
 
 # UI
-**Why are (mostly) no CANCEL buttons?**   
+**Why are there (mostly) no CANCEL buttons?**   
 ESC und X do the same trick. It uses code and UI space.   
 Cancel is for canceling processes.
