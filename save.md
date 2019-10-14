@@ -1,13 +1,15 @@
+> **PATH**: lib/apps/arSave.py
+
 ![desktop_load](https://user-images.githubusercontent.com/9514022/30782643-477e0060-a136-11e7-883d-eadc16fbf0e0.gif)
 
 ## arSaveAs
 ![arsave](https://user-images.githubusercontent.com/9514022/31718756-4e3dac1e-b411-11e7-9774-7a505a3c7a01.PNG)
 
-Creates a new shot/asset and saves the current (unsaved) file properly in the structure.
+Creates a new asset/shot and saves the current (unsaved) file properly in the structure.
 
-- creates the folder
-- saves the file (with correct naming)
-- metadata (shot info & screenshot/render)
+- creates directory
+- saves file (with correct naming)
+- saves metadata (shot info & screenshot/render)
 
 
 ## arSave
@@ -16,16 +18,15 @@ Creates a new shot/asset and saves the current (unsaved) file properly in the st
 Versions up the current scene with an optional comment and a screenshot/render.
 
 - version up
-- saves the file
-- metadata (shot info, comment and screenshot/render)
+- s. arSaveAs
 
 
 ## Load
 ![arload](https://user-images.githubusercontent.com/9514022/31718758-4e7590e8-b411-11e7-862d-80613234a818.PNG)
 
-Shot/Asset manager to open up files inside the pipeline.
+Opens assets, shots, textures and renderings of the project.
 
-- opens file with the pipeline software & context
+- opens files inside the pipeline software and context
 - optional: creates shots/assets
 
 
