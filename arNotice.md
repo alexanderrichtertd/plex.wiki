@@ -1,3 +1,6 @@
+> **PATH**: lib/apps/arNotice.py   
+Popup to inform the user about success, warnings, problems and extra information.
+
 ![arnotice](https://user-images.githubusercontent.com/9514022/30782760-ae78cdfc-a138-11e7-936c-b4a72c4453ed.jpg)
 
 ```python
