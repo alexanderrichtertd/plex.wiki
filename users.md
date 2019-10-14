@@ -5,9 +5,9 @@ from tank import Tank
 
 Tank().setup(user_id=os.getenv('username'))
 
-Tank().create(user_id=os.getenv('username'), 
-              name=os.getenv('username'), 
-              settings = {}, 
+Tank().create(user_id=os.getenv('username'),   
+              name=os.getenv('username'),   
+              settings = {},    
               rights = 'artist')
 
 
