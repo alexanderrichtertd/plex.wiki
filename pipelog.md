@@ -1,6 +1,9 @@
 ![Logging](https://cloud.githubusercontent.com/assets/9514022/19410899/44f17ad2-92f7-11e6-90e9-70a454864452.png)
 
-Tracking of the scripts processes written into the _console_ (info) and _$user.log_ (debug) files.
+> LOG File: data/user/$user/$user.log   
+> WINDOWS: data\user\arichter\arichter.log     
+
+Tracking the script processes printing it into the _console_ (info) and _$user.log_ (debug) files.
 
 ### IMPORT
 Add this snippet into your script to use the pipeline log system. 
@@ -19,8 +22,5 @@ LOG   = Tank().log.init(script=TITLE)
 The logging system is adapted from the python logging with custom settings.      
 ```python
 LOG.info/debug/warning/critical(STRING) # console  - inform the user about processes      
-LOG.error(STRING, exc_info=True)        # log file - debug informations
+LOG.error(STRING, exc_info=True)        # log file - debug information
 ```
-
-> `data/user/$user/$user.log`   
-> WINDOWS: data\user\arichter\arichter.log     
