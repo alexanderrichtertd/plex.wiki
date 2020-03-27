@@ -31,12 +31,13 @@ Set software versions, paths and the main project path.
 
 ## 3. start software
 execute software: _exe/windows/maya.bat_ (Maya | Nuke | Houdini | arDesktop)
-> Tip: Add arDesktop to your OS startup and create shortcuts of the software executables.
+> Tip: Add arDesktop to your OS startup and create shortcuts of the software executable.
 
 ***
 
-## Troubleshooting
-### **"Windows cannot find 'pythonw'"** or **Maya/Nuke/... doesn't start.**   
+## Troubleshooting   
+
+**"Windows cannot find 'pythonw'"** or **Maya/Nuke/... doesn't start.**   
 
 ![pythonw_error](https://user-images.githubusercontent.com/9514022/77765274-4f5d0180-703e-11ea-9e64-55af3218c9a3.png)   
 Make sure that Python is installed correctly.
@@ -47,9 +48,10 @@ Make sure that Python is installed correctly.
 
 ***
 
-### **Your path "is not recognised as an internal or external command ..."**   
+## **Your path "is not recognized as an internal or external command ..."**   
 
 ![path_issues](https://user-images.githubusercontent.com/9514022/77765271-4e2bd480-703e-11ea-9c05-72514cb928a7.PNG)
 
-The issue is with having spaces in your path (e.g. "_C:\Google Drive\Plex_").   
+The issue is with having spaces in your path (e.g. "_C:\Google Drive\Plex_").    
+
 Usually quotes ("_path_") around the path solve this issue. Seems sometimes not be the case. The easiest solution is to move Plex to a location without spaces ... I know it is silly. Will add other solutions when I found them.
