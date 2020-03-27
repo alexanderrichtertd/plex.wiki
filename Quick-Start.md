@@ -2,10 +2,9 @@
 
 ## 1. packages (download)
 **DESKTOP APP**
-- [Python 2.7](https://www.python.org/downloads) (need install)       
-Make sure to set your Python path to the environment variable PATH    
-e.g PATH: C:\Python27;    
-**CHECK:** Open console and type "python".
+- [Python 2.7](https://www.python.org/downloads)
+**CHECK if Python is installed correctly:** Open console and type "python"      
+
 - [PySide 2](https://pypi.org/project/PySide2)   
 (needed for arDesktop)
 
@@ -33,3 +32,8 @@ Set software versions, paths and the main project path.
 ## 3. start software
 execute software: _exe/windows/maya.bat_ (Maya | Nuke | Houdini | arDesktop)
 > Tip: Add arDesktop to your OS startup and create shortcuts of the software executables.
+
+
+
+For issues with the execution of Plex see [here](https://github.com/alexanderrichtertd/plex/wiki/FAQs).
+
