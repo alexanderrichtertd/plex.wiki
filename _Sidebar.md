@@ -57,7 +57,7 @@
 
 ***
 
-**[Videos](https://github.com/alexanderrichtertd/plex/wiki/videos)**   
+**[Tutorial Videos](https://github.com/alexanderrichtertd/plex/wiki/videos)**   
 **[Releases](https://github.com/alexanderrichtertd/plex/releases)**    
 **[Contribute](https://github.com/alexanderrichtertd/plex/wiki/How-to-Contribute)**      
 
