@@ -33,6 +33,13 @@ Set software versions, paths and the main project path.
 execute software: _exe/windows/maya.bat_ (Maya | Nuke | Houdini | arDesktop)
 > Tip: Add arDesktop to your OS startup and create shortcuts of the software executable.
 
+
+## 4. create project
+project template: plex/project
+1. copy and rename this folder to your project directory
+2. ADD this path to _data/project/default/project.yml_ path
+
+
 ***
 
 ## Troubleshooting   
