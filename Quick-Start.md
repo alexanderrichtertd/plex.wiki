@@ -2,8 +2,8 @@
 
 ## 1. packages (download)
 **DESKTOP APP**
-- [Python 2.7](https://www.python.org/downloads)
-**CHECK if Python is installed correctly:** Open console and type "python"      
+- [Python 2.7](https://www.python.org/downloads)   
+**CHECK if installed correctly:** Open console and type "python"      
 
 - [PySide 2](https://pypi.org/project/PySide2)   
 (needed for arDesktop)
