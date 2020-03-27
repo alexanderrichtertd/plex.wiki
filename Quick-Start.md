@@ -6,9 +6,10 @@
 Make sure to set your Python path to the environment variable PATH    
 e.g PATH: C:\Python27;    
 **CHECK:** Open console and type "python".
+- [PySide 2](https://pypi.org/project/PySide2)   
+(needed for arDesktop)
 
 **INCLUDED** (lib/extern)
-- [PySide](https://pypi.python.org/pypi/PySide)
 - [yaml](https://pypi.python.org/pypi/PyYAML)
 - [Qt.py](https://raw.githubusercontent.com/mottosso/Qt.py/master/Qt.py)
 
