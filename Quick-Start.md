@@ -34,6 +34,6 @@ execute software: _exe/windows/maya.bat_ (Maya | Nuke | Houdini | arDesktop)
 > Tip: Add arDesktop to your OS startup and create shortcuts of the software executables.
 
 
-
+## Installation issues
 For issues with the execution of Plex see [here](https://github.com/alexanderrichtertd/plex/wiki/FAQs).
 
