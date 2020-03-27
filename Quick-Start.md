@@ -48,7 +48,7 @@ Make sure that Python is installed correctly.
 
 ***
 
-## **Your path "is not recognized as an internal or external command ..."**   
+**Your path "is not recognized as an internal or external command ..."**    
 
 ![path_issues](https://user-images.githubusercontent.com/9514022/77765271-4e2bd480-703e-11ea-9c05-72514cb928a7.PNG)
 
