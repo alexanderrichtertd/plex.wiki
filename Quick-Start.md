@@ -36,7 +36,7 @@ execute software: _exe/windows/maya.bat_ (Maya | Nuke | Houdini | arDesktop)
 
 ## 4. create project
 project template: plex/project
-1. copy and rename this folder to your project directory
+1. COPY and rename this folder to your project directory
 2. ADD this path to _data/project/default/project.yml_ path
 
 
