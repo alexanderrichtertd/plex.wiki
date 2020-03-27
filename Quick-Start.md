@@ -33,9 +33,9 @@ Set software versions, paths and the main project path.
 execute software: _exe/windows/maya.bat_ (Maya | Nuke | Houdini | arDesktop)
 > Tip: Add arDesktop to your OS startup and create shortcuts of the software executables.
 
+***
 
-## Installation issues
-# ISSUES
+## Troubleshooting
 ### **"Windows cannot find 'pythonw'"** or **Maya/Nuke/... doesn't start.**   
 
 ![pythonw_error](https://user-images.githubusercontent.com/9514022/77765274-4f5d0180-703e-11ea-9e64-55af3218c9a3.png)   
