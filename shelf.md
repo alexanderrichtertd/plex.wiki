@@ -1,7 +1,7 @@
 ## DEFAULT SHELF
 > **PATH**: software/maya/shelf   
 
-![arshelf](https://cloud.githubusercontent.com/assets/9514022/17834413/5cf0f574-673f-11e6-982a-cbd7a0a30833.png)
+![image](https://user-images.githubusercontent.com/9514022/77828952-f7e29280-711e-11ea-956e-fa02ff3ef89d.png)
 
 [Example]
 
