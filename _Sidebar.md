@@ -51,7 +51,7 @@
 **lib/apps**
 * [arUtil](https://github.com/alexanderrichtertd/plex/wiki/arUtil)
 * [arDesktop](https://github.com/alexanderrichtertd/plex/wiki/arDesktop)
-* [arSave/arLoad](https://github.com/alexanderrichtertd/plex/wiki/save)
+* [arSave/arLoad](https://github.com/alexanderrichtertd/plex/wiki/arSave)
 * [arNotice](https://github.com/alexanderrichtertd/plex/wiki/arNotice)
 * [arSmartLoader](https://github.com/alexanderrichtertd/plex/wiki/SmartLoader)
 
