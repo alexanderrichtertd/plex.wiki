@@ -14,7 +14,6 @@
 
 ## Software
 * [arDesktop](https://github.com/alexanderrichtertd/plex/wiki/arDesktop)
-* [Save/Load](https://github.com/alexanderrichtertd/plex/wiki/save)
 
 **Maya**
 * [userSetup](https://github.com/alexanderrichtertd/plex/wiki/userSetup)
