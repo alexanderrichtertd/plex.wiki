@@ -21,7 +21,7 @@ from arUtil import ArUtil
 #*********************************************************************
 # VARIABLE
 TITLE = os.path.splitext(os.path.basename(__file__))[0]
-LOG   = Tank().log.init(script=TITLE)
+LOG   = Tank().log.init(script=__name__)
 
 
 #*********************************************************************
@@ -31,10 +31,10 @@ class NewScript(ArUtil):
     def __init__(self):
         super(NewScript, self).__init__()
 
-        path_ui = ("/").join([os.path.dirname(__file__), "ui", TITLE + ".ui"])
+        path_ui = ("/").join([os.path.dirname(__file__), "ui", __name__ + ".ui"])
         self.wgNewScript = QtUiTools.QUiLoader().load(path_ui)
 
-        self.wgHeader.setWindowTitle(TITLE)
+        self.wgHeader.setWindowTitle(__name__)
         self.resize_widget(self.wgNewScript)
         self.wgHeader.layMain.addWidget(self.wgNewScript, 0, 0)
 
