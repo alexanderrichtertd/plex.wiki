@@ -20,8 +20,7 @@ from arUtil import ArUtil
 
 #*********************************************************************
 # VARIABLE
-TITLE = os.path.splitext(os.path.basename(__file__))[0]
-LOG   = Tank().log.init(script=__name__)
+LOG = Tank().log.init(script=__name__)
 
 
 #*********************************************************************
