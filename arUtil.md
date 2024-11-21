@@ -30,7 +30,7 @@ class NewScript(ArUtil):
     def __init__(self):
         super(NewScript, self).__init__()
 
-        path_ui = ("/").join([os.path.dirname(__file__), "ui", __name__ + ".ui"])
+        path_ui = "/".join([os.path.dirname(__file__), "ui", __name__ + ".ui"])
         self.wgNewScript = QtUiTools.QUiLoader().load(path_ui)
 
         self.wgHeader.setWindowTitle(__name__)
