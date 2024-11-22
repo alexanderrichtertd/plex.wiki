@@ -13,10 +13,10 @@
 * [Naming Convention](https://github.com/alexanderrichtertd/plex/wiki/Naming-Convention)
 
 ## Software
-[**Maya**](https://github.com/alexanderrichtertd/plex/wiki/Maya)
-[**Nuke**](https://github.com/alexanderrichtertd/plex/wiki/init)
-[**3ds Max**](https://github.com/alexanderrichtertd/plex/wiki/startup)
-**Houdini**
+* [**Maya**](https://github.com/alexanderrichtertd/plex/wiki/Maya)
+* [**Nuke**](https://github.com/alexanderrichtertd/plex/wiki/init)
+* [**3ds Max**](https://github.com/alexanderrichtertd/plex/wiki/startup)
+* **Houdini**
 
 ***
 
