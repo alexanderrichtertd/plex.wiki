@@ -37,6 +37,8 @@
 * [Data [yml]](https://github.com/alexanderrichtertd/plex/wiki/Data-%5Byml%5D)
 
 ## Scripts
+* [**config**](https://github.com/alexanderrichtertd/plex/wiki/config)
+
 **lib**
 * [tank](https://github.com/alexanderrichtertd/plex/wiki/tank)
 * [software](https://github.com/alexanderrichtertd/plex/wiki/software)
