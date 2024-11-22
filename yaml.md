@@ -17,8 +17,8 @@
 # Guideline
 # UPPERCASE: for dictionary   
 MAYA:   
-    path: C:/Program Files/Autodesk/Maya2017/maya.exe    
-    version: 2017
+    path: C:/Program Files/Autodesk/Maya2024/maya.exe    
+    version: 2024
 
 # lowercase: For lists or ones
 resolution:
