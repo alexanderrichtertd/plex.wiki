@@ -31,10 +31,8 @@
 **lib**
 * [tank](https://github.com/alexanderrichtertd/plex/wiki/tank)
 * [software](https://github.com/alexanderrichtertd/plex/wiki/software)
-* context
 * [users](https://github.com/alexanderrichtertd/plex/wiki/users)
 * [pipelog](https://github.com/alexanderrichtertd/plex/wiki/pipelog)
-* pipestats
 * [snapshot](https://github.com/alexanderrichtertd/plex/wiki/snapshot)
 
 **lib/apps**
