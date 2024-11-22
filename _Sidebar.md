@@ -13,14 +13,9 @@
 * [Naming Convention](https://github.com/alexanderrichtertd/plex/wiki/Naming-Convention)
 
 ## Software
-[**Maya**](https://github.com/alexanderrichtertd/plex/wiki/Maya:-userSetup)
-* [shelf](https://github.com/alexanderrichtertd/plex/wiki/shelf)
-
+[**Maya**](https://github.com/alexanderrichtertd/plex/wiki/Maya)
 [**Nuke**](https://github.com/alexanderrichtertd/plex/wiki/init)
-* [gizmos](https://github.com/alexanderrichtertd/plex/wiki/gizmos)
-
 [**3ds Max**](https://github.com/alexanderrichtertd/plex/wiki/startup)
-
 **Houdini**
 
 ***
