@@ -13,7 +13,7 @@
 * [Naming Convention](https://github.com/alexanderrichtertd/plex/wiki/Naming-Convention)
 
 ## Software
-* [arDesktop](https://github.com/alexanderrichtertd/plex/wiki/arDesktop)
+[**arDesktop**](https://github.com/alexanderrichtertd/plex/wiki/arDesktop)
 
 [**Maya**](https://github.com/alexanderrichtertd/plex/wiki/Maya:-userSetup)
 * [shelf](https://github.com/alexanderrichtertd/plex/wiki/shelf)
