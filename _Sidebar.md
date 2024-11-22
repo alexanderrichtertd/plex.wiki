@@ -34,10 +34,10 @@
 ## Development
 * [Principles](https://github.com/alexanderrichtertd/plex/wiki/Principles)
 * [Structure](https://github.com/alexanderrichtertd/plex/wiki/Structure)
-* [Data [yml]](https://github.com/alexanderrichtertd/plex/wiki/Data-%5Byml%5D)
 
 ## Scripts
-* [**config**](https://github.com/alexanderrichtertd/plex/wiki/config)
+[**config**](https://github.com/alexanderrichtertd/plex/wiki/config)
+* [yaml](https://github.com/alexanderrichtertd/plex/wiki/Data-%5Byml%5D)
 
 **lib**
 * [tank](https://github.com/alexanderrichtertd/plex/wiki/tank)
