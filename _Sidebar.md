@@ -33,7 +33,7 @@
 
 ## Scripts
 [**config**](https://github.com/alexanderrichtertd/plex/wiki/config)
-* [yaml](https://github.com/alexanderrichtertd/plex/wiki/Data-%5Byml%5D)
+* [yaml](https://github.com/alexanderrichtertd/plex/wiki/yaml)
 
 **lib**
 * [tank](https://github.com/alexanderrichtertd/plex/wiki/tank)
