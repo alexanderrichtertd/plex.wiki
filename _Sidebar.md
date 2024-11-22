@@ -15,19 +15,15 @@
 ## Software
 * [arDesktop](https://github.com/alexanderrichtertd/plex/wiki/arDesktop)
 
-**Maya**
-* [userSetup](https://github.com/alexanderrichtertd/plex/wiki/userSetup)
+[**Maya**](https://github.com/alexanderrichtertd/plex/wiki/userSetup)
 * [shelf](https://github.com/alexanderrichtertd/plex/wiki/shelf)
 
-**Nuke**
-* [init & menu](https://github.com/alexanderrichtertd/plex/wiki/init)
+[**Nuke**](https://github.com/alexanderrichtertd/plex/wiki/init)
 * [gizmos](https://github.com/alexanderrichtertd/plex/wiki/gizmos)
 
-**3ds Max**
-* [startup](https://github.com/alexanderrichtertd/plex/wiki/startup)
+[**3ds Max**](https://github.com/alexanderrichtertd/plex/wiki/startup)
 
 **Houdini**
-* init & menu
 
 ***
 
