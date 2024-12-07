@@ -4,7 +4,7 @@ Manages the **overall connections** between different states and **tasks** of a 
 To keep the process consistent, understandable and connected. 
 
 ## SOFTWARE
-- [x] version (Maya 2019) 
+- [x] version (Maya 2024) 
 - [x] task
 - [x] format (in & out)
 - [x] others
