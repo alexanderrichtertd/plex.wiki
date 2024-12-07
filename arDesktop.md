@@ -1,4 +1,4 @@
-> **PATH**: lib/apps/arDesktop.py   
+> **PATH**: scripts/plugins/arDesktop.py   
 > **START**: exe/windows/arDesktop.bat   
 
 Desktop application to start software packages, open/set specific project and pipeline paths and apps. 
