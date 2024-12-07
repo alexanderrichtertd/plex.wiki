@@ -1,4 +1,4 @@
-> [github: project structure](https://github.com/richteralexander/arProject)
+> [GitHub: project structure](https://github.com/alexanderrichtertd/plex/tree/master/project)
 
 ![Folder Structure](https://cloud.githubusercontent.com/assets/9514022/17913288/3e6d3156-6999-11e6-87fb-b7ac78dce362.png)
 
@@ -11,18 +11,16 @@ Shows just assets and shots related to the task. (ASSET/RIG/mike)
 Easier to switch if the artist is working on more tasks at once. Generalist approach for smaller projects. (ASSET/mike/RIG)
 
 ## Directory
-* **00_pipeline** - custom settings, plugins & scripts for the show
-* **05_sandbox** - private space to save junk and tests
+* **0_pipeline** - custom settings, plugins & scripts for the show
+* **1_sandbox** - private space to save junk and tests
   * arichter
 
-* 10_planning
+* 2_preproduction
   * festival
   * meetings
   * presentation
   * promotion
   * making_of  
-
-* **20_pre**
   * reference
   * rnd
   * screenplay
@@ -30,29 +28,24 @@ Easier to switch if the artist is working on more tasks at once. Generalist appr
   * storyboard
   * animatic
 
-* **25_footage** - common assets, shaders & textures
+* **3_footage** - common assets, shaders & textures
   * hdri
   * texture
   * shader
   * scene
 
-* **30_assets** - assets
+* **4_assets** - assets
   * (optional: char, prop, set, location)
   * asset_name 
      * GEO, RIG, SHD(, TEX)
        * WORK, PUBLISH
 
-* **40_shots** (s010, s020 ...) - working scenes
+* **4_shots** (s010, s020 ...) - working scenes
   * s010
     * ANIM, FX, LGT, COMP
        * WORK, PUBLISH
 
-* **45_render** - Rendered images
-  * s010
-     * ANIM (playblasts), FX (tech render), LGT, COMP
-       * WORK, PUBLISH
-
-* **50_post**
+* **5_post**
   * edit
      * cut
      * sound
