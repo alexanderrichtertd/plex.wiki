@@ -3,43 +3,40 @@
 Main class which combines all the important classes in terms of information and setup.
 
 ```python
-from tank import Tank
+import plex
 
 # Start Maya
-Tank().start_software(software="maya", open_file="/servers/project/test.ma")
+plex.software.start(software="maya", open_file="/servers/project/test.ma")
 
 
 #*******************************************************************
 # PROPERTIES
 
 # GET software class
-Tank().software
+plex.software
 
 # GET user class
-Tank().user
-
-# GET user class
-Tank().context
+plex.context
 
 # GET logger
-Tank().log
+plex.log
 
 
 #*******************************************************************
-# DATA
+# CONFIG
 
 # GET all config data as dict
-Tank().data
+plex.config
 
 # GET project.yml
-Tank().data_project
+plex.config_project
 
 # GET current dcc/$software.yml
-Tank().data_software
+plex.config_software
 
 # GET script.yml
-Tank().data_script
+plex.config_script
 
 # GET notice.yml
-Tank().data_notice
+plex.config_notice
 ```
