@@ -1,4 +1,4 @@
-> **PATH**: lib/apps/arNotice.py     
+> **PATH**: scripts/plugins/arNotice.py     
 
 Popup to inform the user about success, warnings, problems and extra information.
 
@@ -12,8 +12,9 @@ note = arNotice.Notice(title    = 's310_Halo_RIG_v004',
                        msg      = 'open this and this file',
                        user     = 'name', # optional
                        func     = 'LOAD',
-                       img      = 'lbl/lblCreate131',
+                       img      = 'icon/load',
                        img_link = 'www.richteralexander.com')
+
 # create note
 arNotice.ArNotice(note)
 ```
