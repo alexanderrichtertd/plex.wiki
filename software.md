@@ -6,10 +6,10 @@ Software template parented by all DCC packages. Creates basic functions which ar
 
 ```python
 # START software
-from tank import Tank
+import plex
 
 # USE tank to get the current software class
-Tank().start_software(software='maya', open_file='')
+plex.software.start(software='maya', open_file='')
 # Will use software/maya/maya_dcc.py which is a child of lib/software.py
 ```
 ## add_menu
@@ -28,6 +28,5 @@ Informs the user about changes and implementations at the software start.
 
 ```python    
 def print_header()
-def print_checked_header(content, func)
 ```
 ![console_feedback](https://user-images.githubusercontent.com/9514022/26878366-85159aa4-4b8d-11e7-8a22-8863274dbbe4.PNG)
