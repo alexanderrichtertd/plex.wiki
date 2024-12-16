@@ -35,7 +35,7 @@
 * [arDesktop](https://github.com/alexanderrichtertd/plex/wiki/arDesktop)
 * [arSave/arLoad](https://github.com/alexanderrichtertd/plex/wiki/arSave)
 * [arNotice](https://github.com/alexanderrichtertd/plex/wiki/arNotice)
-* arSettings
+* arConfig
 
 **in development**
 * [arSmartLoader](https://github.com/alexanderrichtertd/plex/wiki/SmartLoader)
