@@ -28,12 +28,14 @@
 * [plex](https://github.com/alexanderrichtertd/plex/wiki/plex)
 * [software](https://github.com/alexanderrichtertd/plex/wiki/software)
 * [plexlog](https://github.com/alexanderrichtertd/plex/wiki/plexlog)
+* [plexfunc](https://github.com/alexanderrichtertd/plex/wiki/plexfunc)
 
 **scripts/plugins**
 * [arUtil](https://github.com/alexanderrichtertd/plex/wiki/arUtil)
 * [arDesktop](https://github.com/alexanderrichtertd/plex/wiki/arDesktop)
 * [arSave/arLoad](https://github.com/alexanderrichtertd/plex/wiki/arSave)
 * [arNotice](https://github.com/alexanderrichtertd/plex/wiki/arNotice)
+* [arNotice](https://github.com/alexanderrichtertd/plex/wiki/arSettings)
 
 **in development**
 * [arSmartLoader](https://github.com/alexanderrichtertd/plex/wiki/SmartLoader)
