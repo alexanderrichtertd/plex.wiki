@@ -18,7 +18,7 @@
 - [Python 3](https://www.python.org/downloads)   
 CHECK if installed correctly: Open console, type "python" and execute      
 
-- [PySide](https://pypi.org/project/PySide2)   
+- [PySide 6](https://pypi.org/project/PySide6)   
 (needed for arDesktop)
 
 **INCLUDED** (lib/extern)
@@ -38,8 +38,8 @@ or
 
 3. **Set** your configurations:   
 Set software versions, paths and the main project path.    
- - _data/project/default/project.yml_ (name, path, resolution, ...)
- - _data/project/default/ddc/maya.yml_ (software version ...)  
+ - _config/project/default/project.yml_ (name, path, resolution, ...)
+ - _config/project/default/ddc/maya.yml_ (software version ...)  
 
 
 ## 3. start software
